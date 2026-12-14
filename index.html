@@ -3014,6 +3014,7 @@ $("#gBody").addEventListener("click",async e=>{
   const r=G.sel&&G.reportes.find(z=>z.dane===G.sel);
   try{
     if(x==="cartera-xlsx"){exportCartera();return}
+    if(x==="cartera-xlsx-mun"){exportCarteraPorMunicipio();return}
     if(x==="nacional-xlsx"){exportNacional();return}
     if(x==="pae-xlsx"){exportPAE();return}
     if(x==="muni-xlsx"){exportMuni(r.dane,repOf(r));return}
@@ -3032,26 +3033,40 @@ $("#gBody").addEventListener("click",async e=>{
 });
 
 /* --- productos --- */
-function allRows(onlyValid){const out={nec:[],int:[],pro:[]};G.reportes.forEach(r=>{if(onlyValid&&r.estado!=="validado")return;const R=repOf(r),base={municipio:r.municipio,dane:r.dane,subregion:r.subregion,estadoR:r.estado},iv=Object.fromEntries(R.intervenciones.map(x=>[x.id,x]));
+function allRows(onlyValid,dane){const out={nec:[],int:[],pro:[]};G.reportes.forEach(r=>{if(onlyValid&&r.estado!=="validado")return;if(dane&&r.dane!==dane)return;const R=repOf(r),base={municipio:r.municipio,dane:r.dane,subregion:r.subregion,estadoR:r.estado},iv=Object.fromEntries(R.intervenciones.map(x=>[x.id,x]));
   R.necesidades.forEach(x=>out.nec.push(Object.assign({},base,x)));R.intervenciones.forEach(x=>out.int.push(Object.assign({},base,x)));R.proyectos.forEach(x=>out.pro.push(Object.assign({},base,x,{_linea:(iv[x.intervencion]||{}).linea||"",_tax:(iv[x.intervencion]||{}).taxonomia||""})))});return out}
 function gCartera(){
-  const onlyV=G.onlyValid!==false,D=allRows(onlyV);
-  $("#gBody").innerHTML=`<div class="listhead"><h2>Cartera Única</h2><label class="chk"><input type="checkbox" id="onlyV"${onlyV?" checked":""}> Solo reportes validados</label><button class="btn small" type="button" data-x="cartera-xlsx">Descargar Excel</button></div>
+  const onlyV=G.onlyValid!==false,mun=G.carMun||"",D=allRows(onlyV,mun);
+  const mOpts=[...G.reportes].sort((a,b)=>a.municipio.localeCompare(b.municipio,"es")).map(r=>`<option value="${esc(r.dane)}"${r.dane===mun?" selected":""}>${esc(r.municipio)}</option>`).join("");
+  $("#gBody").innerHTML=`<div class="listhead"><h2>Cartera Única</h2><label class="chk">Municipio <select id="carMun"><option value="">Todos (consolidado)</option>${mOpts}</select></label><label class="chk"><input type="checkbox" id="onlyV"${onlyV?" checked":""}> Solo reportes validados</label><button class="btn small" type="button" data-x="cartera-xlsx">${mun?"Descargar Excel del municipio":"Descargar Excel consolidado"}</button><button class="btn small ghost" type="button" data-x="cartera-xlsx-mun">Excel con una hoja por municipio</button></div>
    <p class="muted">Todos los proyectos con municipio, línea PAE, código de taxonomía, costo, fuente y madurez. Instrumento operativo del PAE e insumo para el reporte a la UNGRD.</p>
    <div class="grid4"><div class="stat"><b class="num">${D.pro.length}</b><span>proyectos</span></div><div class="stat b"><b class="num">${money(D.pro.reduce((a,x)=>a+num(x.costo),0))}</b><span>costo total</span></div><div class="stat v"><b class="num">${money(D.pro.reduce((a,x)=>a+num(x.confirmado),0))}</b><span>recursos confirmados</span></div><div class="stat g"><b class="num">${money(D.pro.reduce((a,x)=>a+Math.max(0,num(x.costo)-num(x.confirmado)),0))}</b><span>brecha por gestionar</span></div></div>
    <div class="scroll" style="max-height:620px"><table class="t"><thead><tr><th>Municipio</th><th>ID</th><th>Proyecto</th><th>Línea</th><th>Taxonomía</th><th>Etapa</th><th class="r">Costo</th><th class="r">Confirmado</th><th class="r">Brecha</th><th>Vía</th><th>Próximo paso</th></tr></thead><tbody>
    ${D.pro.map(x=>`<tr><td>${esc(x.municipio)}</td><td>${esc(x.id)}</td><td>${esc(x.nombre)}</td><td>${esc(x._linea)}</td><td>${esc(x._tax)}</td><td>${esc(x.etapa)}</td><td class="r num">${money(num(x.costo))}</td><td class="r num">${money(num(x.confirmado))}</td><td class="r num">${num(x.costo)?money(num(x.costo)-num(x.confirmado)):"—"}</td><td>${esc(x.via)}</td><td>${esc(x.proximoPaso)}</td></tr>`).join("")||'<tr><td colspan="11" class="muted">Sin proyectos en este filtro.</td></tr>'}
    </tbody></table></div>`;
   $("#onlyV").onchange=e=>{G.onlyValid=e.target.checked;gCartera()};
+  $("#carMun").onchange=e=>{G.carMun=e.target.value;gCartera()};
 }
 function exportCartera(){
-  const onlyV=G.tab==="cartera"?G.onlyValid!==false:false,D=allRows(onlyV),b=[["municipio","Municipio",16],["dane","DANE",8],["subregion","Subregión",16],["estadoR","Estado del reporte",14]];
+  const onlyV=G.tab==="cartera"?G.onlyValid!==false:false,mun=G.tab==="cartera"?(G.carMun||""):"",D=allRows(onlyV,mun),b=[["municipio","Municipio",16],["dane","DANE",8],["subregion","Subregión",16],["estadoR","Estado del reporte",14]];
   const sh=(n,t,extra)=>({nombre:n,columnas:b.map(([,tt,w])=>({t:tt,w})).concat(XC[t].map(([,tt,w])=>({t:tt,w})),(extra||[]).map(([,tt,w])=>({t:tt,w}))),filas:D[t].map(x=>b.map(([k])=>x[k]).concat(XC[t].map(([k])=>cellOut(k,x[k])),(extra||[]).map(([k])=>k==="_brecha"?(num(x.costo)?num(x.costo)-num(x.confirmado):""):x[k])))});
-  const res=G.reportes.map(r=>{const R=repOf(r);return[r.municipio,r.dane,r.subregion,ESTADO[r.estado][1],R.necesidades.length,R.intervenciones.length,R.proyectos.length,R.intervenciones.reduce((a,x)=>a+num(x.costo),0),R.proyectos.reduce((a,x)=>a+num(x.costo),0),R.proyectos.reduce((a,x)=>a+num(x.confirmado),0),r.estado==="sin iniciar"?"":alertas(R).filter(a=>a.n==="crit").length,r.actualizado?fdt(r.actualizado):""]});
+  const res=G.reportes.filter(r=>!mun||r.dane===mun).map(r=>{const R=repOf(r);return[r.municipio,r.dane,r.subregion,ESTADO[r.estado][1],R.necesidades.length,R.intervenciones.length,R.proyectos.length,R.intervenciones.reduce((a,x)=>a+num(x.costo),0),R.proyectos.reduce((a,x)=>a+num(x.costo),0),R.proyectos.reduce((a,x)=>a+num(x.confirmado),0),r.estado==="sin iniciar"?"":alertas(R).filter(a=>a.n==="crit").length,r.actualizado?fdt(r.actualizado):""]});
   XLSX.escribir([
     {nombre:"Resumen por municipio",columnas:["Municipio","DANE","Subregión","Estado","Necesidades","Intervenciones","Proyectos","Costo intervenciones","Costo proyectos","Confirmado","Alertas críticas","Actualizado"].map(t=>({t,w:16})),filas:res},
     sh("Proyectos (Cartera Única)","pro",[["_linea","Línea PAE",10],["_tax","Taxonomía",14],["_brecha","Brecha (pesos)",16]]),sh("Intervenciones","int"),sh("Necesidades","nec")
-  ],`Cartera_Unica_PAE_Caldas_${onlyV?"validados_":""}${new Date().toISOString().slice(0,10)}.xlsx`);
+  ],`Cartera_Unica_PAE_Caldas_${mun?(G.reportes.find(r=>r.dane===mun)||{}).municipio.replace(/\s+/g,"_")+"_":""}${onlyV?"validados_":""}${new Date().toISOString().slice(0,10)}.xlsx`);
+}
+/* Un archivo con una hoja de proyectos por municipio (además del resumen) */
+function exportCarteraPorMunicipio(){
+  const onlyV=G.tab==="cartera"?G.onlyValid!==false:false,b=[["municipio","Municipio",16],["dane","DANE",8],["subregion","Subregión",16],["estadoR","Estado del reporte",14]],ex=[["_linea","Línea PAE",10],["_tax","Taxonomía",14],["_brecha","Brecha (pesos)",16]];
+  const hojas=[],usados={};
+  [...G.reportes].sort((a,b)=>a.municipio.localeCompare(b.municipio,"es")).forEach(r=>{const D=allRows(onlyV,r.dane);if(!D.pro.length)return;
+    let n=r.municipio.replace(/[\[\]:*?\/\\]/g,"").slice(0,31);while(usados[n])n=n.slice(0,29)+"_"+(usados[n]++);usados[n]=1;
+    hojas.push({nombre:n,columnas:b.map(([,t,w])=>({t,w})).concat(XC.pro.map(([,t,w])=>({t,w})),ex.map(([,t,w])=>({t,w}))),filas:D.pro.map(x=>b.map(([k])=>x[k]).concat(XC.pro.map(([k])=>cellOut(k,x[k])),ex.map(([k])=>k==="_brecha"?(num(x.costo)?num(x.costo)-num(x.confirmado):""):x[k])))})});
+  if(!hojas.length){toast("No hay proyectos para exportar con este filtro",true);return}
+  const T=allRows(onlyV);
+  XLSX.escribir([{nombre:"Índice",columnas:[{t:"Municipio",w:20},{t:"Proyectos",w:12},{t:"Costo (pesos)",w:18},{t:"Confirmado (pesos)",w:18}],filas:hojas.map(h=>{const P=T.pro.filter(x=>x.municipio===h.filas[0][0]);return[h.filas[0][0],P.length,P.reduce((a,x)=>a+num(x.costo),0),P.reduce((a,x)=>a+num(x.confirmado),0)]})}].concat(hojas),
+    `Proyectos_por_municipio_PAE_Caldas_${onlyV?"validados_":""}${new Date().toISOString().slice(0,10)}.xlsx`);
 }
 function paeRows(){
   const sin=G.reportes.filter(r=>r.dane!=="17001"),man=G.reportes.find(r=>r.dane==="17001");
