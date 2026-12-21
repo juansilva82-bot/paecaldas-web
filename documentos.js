@@ -10,15 +10,15 @@ window.PAE_APROBADO = [
     titulo: "PAE vigente · actualización aprobada",
     acta: "Acta No. 09 del 10 de septiembre de 2026",
     archivo: "documentos/PAE_Caldas_vigente_Acta09_2026-09-10.pdf",
-    paginas: 27, peso: "5,0 MB",
+    paginas: 27, peso: "1,5 MB",
     resumen: "El Consejo aprueba la actualización del PAE con las nuevas líneas de desarrollo económico y cultura: 17 líneas, $222.500 millones de la Gobernación y $2,217 billones en total. Incluye el acta firmada y el PAE en el formato FR-1703 de la UNGRD."
   },
   {
     titulo: "PAE inicial",
     acta: "Acta No. 08 del 14 de agosto de 2026",
     archivo: "documentos/PAE_Caldas_inicial_Acta08_2026-08-14.pdf",
-    paginas: 28, peso: "3,1 MB",
-    resumen: "El Consejo aprueba por unanimidad el PAE en su versión inicial, con la incorporación de la línea de sistemas productivos. Incluye el acta y el PAE en el formato FR-1703."
+    paginas: 28, peso: "3,4 MB",
+    resumen: "El Consejo aprueba por unanimidad el PAE en su versión inicial, con la incorporación de la línea de sistemas productivos. Incluye el acta firmada y el PAE en el formato FR-1703."
   }
 ];
 
