@@ -645,6 +645,12 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
 .statbtn{all:unset;cursor:pointer;display:block}.statbtn.on{outline:3px solid var(--gold);outline-offset:2px;border-radius:14px}.stat.o b{color:#b26b00}
 .invtipos{margin:26px 0}.invtipos h3{font-size:20px}.invtipos .muted{margin:6px 0 14px}
 .tipogrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}.tipocard{all:unset;cursor:pointer;display:grid;gap:6px;align-content:start;background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:12px;padding:14px 16px}.tipocard:hover{box-shadow:var(--shadow)}.tipocard.on{border-color:var(--gold);border-left-color:var(--gold);background:#fff8ea}.tipocard b{font:700 16px/1.3 var(--head);color:var(--teal)}.tipocard .tn{font-size:14.5px}.tipocard .tn i{font-style:normal;font-weight:700}.tipocard .tc{font-size:13.5px;color:var(--muted,#55615f);line-height:1.45}.tipocard .tf{display:flex;flex-wrap:wrap;gap:6px}.tipocard .tf em{font:600 12px var(--body);font-style:normal;background:#fde9c9;color:#8a5200;padding:3px 8px;border-radius:999px}.tipocard .tf em.ok{background:#e3f1e7;color:#22663a}.tipocard .tf em.m{background:var(--soft);color:var(--teal)}
+.ptbox h3{font-size:20px;margin-bottom:10px}.ptlist{list-style:none;margin:0;padding:0;display:grid;gap:10px}.ptlist li{font-size:16px;line-height:1.5;padding-left:26px;position:relative}.ptlist li::before{content:"✓";position:absolute;left:0;top:0;color:var(--green);font-weight:700}.ptlist b{display:block;color:var(--teal);font-family:var(--head)}
+.ptsteps{list-style:none;counter-reset:p;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.ptsteps li{counter-increment:p;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;display:grid;gap:8px;align-content:start;position:relative}.ptsteps li::before{content:counter(p);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--gold);color:#fff;font:700 22px var(--head)}.ptsteps b{font:700 19px/1.25 var(--head);color:var(--teal)}.ptsteps span{font-size:16px;line-height:1.55}.ptsteps em{font-style:normal;font-size:14px;color:var(--teal);background:var(--soft);border-radius:8px;padding:6px 10px}
+.ptfil{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.ptfil button{all:unset;cursor:pointer;font:600 14px var(--head);color:var(--teal);padding:9px 14px;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--teal)}.ptfil button[aria-pressed="true"]{background:var(--teal);color:#fff}
+.ptgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}.ptcard{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--teal);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px}.ptcard h3{font-size:19px}.ptcard dl{margin:4px 0 0;display:grid;gap:4px}.ptcard dt{font:700 13px var(--head);color:var(--gold);text-transform:uppercase;letter-spacing:.04em;margin-top:6px}.ptcard dd{margin:0;font-size:15.5px;line-height:1.5}.ptfoot{margin-top:auto;padding-top:10px}
+.ptdic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0}.ptdic div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}.ptdic dt{font:700 18px var(--head);color:var(--teal)}.ptdic dd{margin:6px 0 0;font-size:15.5px;line-height:1.5}
+@media (max-width:900px){.ptsteps,.ptdic{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -1148,7 +1154,7 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
     <h3 style="margin-top:28px;font-size:20px">Los grupos que ya se ven en el inventario</h3>
     <p class="sub">Agrupación automática de los proyectos cargados por los municipios, según su nombre, objetivo y línea del PAE. Toque un grupo para verlo en el inventario.</p>
     <div id="finTipos" style="margin-top:14px"><div class="empty">Cargando…</div></div>
-    <div class="note info" style="margin-top:20px"><b class="t">Punto de partida</b>El DNP ofrece proyectos tipo en sectores como educación, salud, transporte, cultura, deporte y vivienda rural en <a href="https://proyectostipo.dnp.gov.co" target="_blank" rel="noopener">proyectostipo.dnp.gov.co</a>. Sobre esa base se pueden contratar los diseños tipo de cada grupo.</div>
+    <div class="oxicta" style="margin-top:22px"><div><h3>Guía de proyectos tipo, paso a paso</h3><p>Qué son los proyectos tipo del DNP, cuáles sirven para la reconstrucción y cómo adaptarlos en 6 pasos.</p></div><div class="finbtns"><a class="btn gold" href="#tipos">Abrir la guía</a></div></div>
   </div></section>
 
   <section class="band cream"><div class="wrap">
@@ -1171,6 +1177,72 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
   </div></section>
 </div>
 
+<!-- =================== GUÍA DE PROYECTOS TIPO =================== -->
+<div id="v-tipos" data-view hidden>
+  <section class="hero photo" style="--img:url(img/sismo-limpieza.jpg)"><div class="wrap" style="grid-template-columns:1fr">
+    <div>
+      <span class="eyebrow">Formular para financiar · guía práctica</span>
+      <h1>Proyectos tipo, paso a paso</h1>
+      <p class="lead">Una guía sencilla para usar los proyectos tipo del Departamento Nacional de Planeación (DNP) en la reconstrucción de Caldas: qué son, cuáles sirven, cómo adaptarlos y cómo llevarlos a Fase III sin empezar de cero.</p>
+      <div class="ctas"><a class="btn gold" href="#tipos" onclick="event.preventDefault();document.getElementById('pt-pasos').scrollIntoView({behavior:'smooth'})">Ver los 6 pasos</a><a class="btn ghost" href="#tipos" onclick="event.preventDefault();document.getElementById('pt-fichas').scrollIntoView({behavior:'smooth'})">Ver los proyectos tipo</a><a class="btn ghost" href="https://proyectostipo.dnp.gov.co" target="_blank" rel="noopener">Catálogo del DNP</a></div>
+    </div>
+  </div></section>
+
+  <section class="band white"><div class="wrap">
+    <div class="shead"><span class="n">01</span><div><h2>¿Qué es un proyecto tipo?</h2><p>Un proyecto que alguien ya formuló bien, para un problema que se repite en muchos municipios. Usted lo toma, lo adapta a su sitio y lo presenta.</p></div></div>
+    <div class="grid2" style="align-items:start">
+      <div class="card ptbox"><h3>Lo que trae el paquete</h3><ul class="ptlist">
+        <li><b>Guía de formulación</b>el problema, la solución y cómo ejecutarla.</li>
+        <li><b>Anexos técnicos</b>diseños, planos, especificaciones y dotaciones.</li>
+        <li><b>Presupuesto y cronograma</b>de referencia, para ajustar a precios de la región.</li>
+        <li><b>MGA modelo</b>la Metodología General Ajustada ya diligenciada como ejemplo.</li>
+        <li><b>Documentos tipo de contratación</b>pliegos y contratos de Colombia Compra Eficiente, para los proyectos que los tienen.</li></ul></div>
+      <div class="card ptbox"><h3>Por qué conviene en la reconstrucción</h3><ul class="ptlist">
+        <li><b>Ahorra plata</b>el DNP calcula ahorros de hasta 70 % en los costos de preinversión.</li>
+        <li><b>Ahorra tiempo</b>hasta cuatro meses menos en la formulación.</li>
+        <li><b>Calidad respaldada</b>los diseños fueron elaborados por especialistas con los ministerios.</li>
+        <li><b>Se replica</b>un mismo modelo sirve para varios municipios del mismo grupo.</li></ul>
+        <div class="finhi" style="margin-top:12px"><b>Para tener en cuenta</b>El proyecto tipo no trae los recursos: es el modelo. La financiación se gestiona en el Fondo Milagro, OxI-R, la Alianza u otras fuentes.</div></div>
+    </div>
+  </div></section>
+
+  <section class="band cream" id="pt-pasos" style="scroll-margin-top:90px"><div class="wrap">
+    <div class="shead"><span class="n">02</span><div><h2>Los 6 pasos</h2><p>De la necesidad al proyecto listo para presentar.</p></div></div>
+    <ol class="ptsteps">
+      <li><b>Identifique el problema</b><span>Parta de la necesidad registrada en el PAE y del daño soportado con el EDAN. Pregúntese: ¿esto se repite en otros municipios?</span><em>Use: inventario de proyectos de la plataforma.</em></li>
+      <li><b>Busque el proyecto tipo</b><span>Revise las fichas de esta guía o el catálogo del DNP y elija el modelo que resuelve su problema.</span><em>Use: fichas abajo y proyectostipo.dnp.gov.co.</em></li>
+      <li><b>Verifique las condiciones mínimas</b><span>Cada modelo pide condiciones: tamaño y pendiente del lote, tipo de suelo, población atendida, servicios públicos. Si no las cumple, el modelo sirve como referencia pero hay que ajustarlo más.</span><em>Use: la guía de formulación del proyecto tipo.</em></li>
+      <li><b>Adapte el modelo a su sitio</b><span>Haga lo que el modelo no puede traer: levantamiento topográfico, estudio de suelos, ajuste de precios a Caldas y, si es reparación o reforzamiento, el diagnóstico estructural de la edificación.</span><em>Use: un formulador asignado desde el inventario.</em></li>
+      <li><b>Diligencie la MGA</b><span>Tome la MGA modelo como ejemplo, cargue sus datos en la MGA Web e indique que es un proyecto tipo. Con estudios y diseños definitivos, el proyecto queda en Fase III.</span><em>Use: el Formulador MGA de la plataforma.</em></li>
+      <li><b>Presente y contrate</b><span>Lleve el proyecto a la ventanilla que le corresponde y, cuando existan, use los documentos tipo de contratación de Colombia Compra Eficiente.</span><em>Use: Formular y financiar · tres ventanillas.</em></li>
+    </ol>
+  </div></section>
+
+  <section class="band white" id="pt-fichas" style="scroll-margin-top:90px"><div class="wrap">
+    <div class="shead"><span class="n">03</span><div><h2>Los proyectos tipo que más sirven para la reconstrucción</h2><p>Una ficha por modelo, con lo que trae, cuándo usarlo en Caldas y qué hay que adaptar. El número indica cuántos proyectos del inventario podrían usarlo.</p></div></div>
+    <div class="ptfil" id="ptFil"></div>
+    <div class="ptgrid" id="ptGrid"></div>
+    <div class="note info" style="margin-top:22px"><b class="t">Reparar no es lo mismo que construir</b>La mayoría de los proyectos tipo están pensados para obra nueva. En sedes, puestos de salud o viviendas averiadas, el modelo sirve como referencia de áreas, especificaciones y presupuesto, y se complementa con el diagnóstico estructural y el diseño de reforzamiento de cada edificación.</div>
+  </div></section>
+
+  <section class="band cream"><div class="wrap">
+    <div class="shead"><span class="n">04</span><div><h2>Diccionario para no perderse</h2></div></div>
+    <dl class="ptdic">
+      <div><dt>MGA</dt><dd>Metodología General Ajustada: el formato del DNP para formular cualquier proyecto de inversión pública.</dd></div>
+      <div><dt>Fase III</dt><dd>Proyecto con estudios y diseños definitivos, presupuesto y cronograma: listo para viabilizar y financiar.</dd></div>
+      <div><dt>Preinversión</dt><dd>Todo lo que se paga antes de la obra: estudios, diseños, topografía, suelos y permisos.</dd></div>
+      <div><dt>Diseño tipo</dt><dd>Un diseño que se repite en varios sitios con ajustes menores.</dd></div>
+      <div><dt>Diagnóstico estructural</dt><dd>Estudio que dice cuánto daño tiene una edificación y si se puede reparar o reforzar.</dd></div>
+      <div><dt>Documentos tipo</dt><dd>Pliegos y contratos estándar de Colombia Compra Eficiente para contratar obras públicas.</dd></div>
+    </dl>
+    <div class="oxicta" style="margin-top:26px">
+      <div><h3>¿Listo para empezar?</h3><p>Busque en el inventario los proyectos de su municipio que encajan en un proyecto tipo y descargue su ficha prellenada.</p></div>
+      <div class="finbtns"><a class="btn gold" href="#inventario">Ir al inventario</a><a class="btn ghost" href="#financiar">Formular y financiar</a></div>
+    </div>
+    <p class="srcnote" style="margin-top:18px">Fuentes: Departamento Nacional de Planeación, Proyectos Tipo (proyectostipo.dnp.gov.co), guías de formulación y folleto de la estrategia; Colombia Compra Eficiente, preguntas frecuentes sobre proyectos tipo.</p>
+  </div></section>
+</div>
+
 <!-- =================== INVENTARIO DE PROYECTOS =================== -->
 <div id="v-inventario" data-view hidden>
   <section class="hero photo" style="--img:url(img/sismo-maquinaria.jpg)"><div class="wrap" style="grid-template-columns:1fr">
@@ -1185,7 +1257,7 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
     <div class="grid4" id="invKpis"></div>
     <div class="invetapas" id="invEtapas"></div>
     <div class="invform" id="invForm"></div>
-    <div class="invtipos"><h3>Proyectos tipo: un diseño para muchos municipios</h3><p class="muted">Proyectos parecidos agrupados por tipología. Un solo diseño tipo, contratado una vez, puede servir para todos los municipios del grupo. Toque un grupo para ver sus proyectos.</p><div id="invTipos"></div></div>
+    <div class="invtipos"><h3>Proyectos tipo: un diseño para muchos municipios</h3><p class="muted">Proyectos parecidos agrupados por tipología. Un solo diseño tipo, contratado una vez, puede servir para todos los municipios del grupo. Toque un grupo para ver sus proyectos. ¿Primera vez? Lea la <a href="#tipos">guía de proyectos tipo, paso a paso</a>.</p><div id="invTipos"></div></div>
     <div class="f3filters">
       <label>Subregión<select id="invSub"><option value="">Todas</option></select></label>
       <label>Municipio<select id="invMun"><option value="">Todos</option></select></label>
@@ -1682,7 +1754,7 @@ function renderNav(){
   $$("#nav a").forEach(a=>{if(a.getAttribute("href")==="#"+v)a.setAttribute("aria-current","page")});
   const lb=$("#logoutBtn");if(lb)lb.addEventListener("click",()=>logout());
 }
-const VIEWS=["inicio","financiar","inventario","fase3","oxi","pueblos","procaldas","ia","ingresar","municipio","gobernacion"];
+const VIEWS=["inicio","financiar","tipos","inventario","fase3","oxi","pueblos","procaldas","ia","ingresar","municipio","gobernacion"];
 function route(){
   let v=(location.hash||"#inicio").slice(1);
   const anc=["resumen",...Object.keys(TAB_DE)].includes(v)?v:null;
@@ -1699,6 +1771,7 @@ function route(){
   if(v==="inicio"){renderDocs();initTabs();renderGlosario();loadPublic();}
   if(v==="fase3")loadFase3();
   if(v==="inventario")loadInv();
+  if(v==="tipos"){renderTiposGuia();loadInv().then(renderTiposGuia)}
   if(v==="financiar")loadInv().then(()=>{const el=$("#finTipos");if(el&&INV)el.innerHTML=tiposHTML(INV)});
   if(v==="oxi")renderOxi();
   if(v==="pueblos")renderPueblos();
@@ -2506,6 +2579,34 @@ function fichaAlianza(x){const t=tipoObj(tipoDe(x)),l=LIN.find(z=>z.id===x.linea
     D83:x.producto||x.nombre,Q83:x.costo?Math.round(x.costo/1e5)/10:"",S89:x.municipio,C98:"Borrador prellenado desde la plataforma PAE Caldas: revisar y completar",C100:hoy};
   const nom=`Ficha_Alianza_${x.municipio}_${x.id}`.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^A-Za-z0-9_]+/g,"_")+".xlsm";
   return XLSX.rellenar("documentos/Ficha_de_proyecto_Alianza_Empresas_y_Fundaciones.xlsm",C,nom)}
+/* ================= GUÍA DE PROYECTOS TIPO (DNP) ================= */
+const PT=[
+ {s:"Educación",t:"Construcción y dotación de infraestructura educativa",tipo:"edu",trae:"Sede educativa por módulos: comedor y cocina, aulas de básica y media, aula de preescolar con baños, y zona docente.",cuando:"Sedes destruidas, sedes que deben reubicarse o que necesitan aulas nuevas. Para sedes averiadas, sirve como referencia de áreas y especificaciones.",adap:"Lote, pendiente y suelos; número de módulos según matrícula; diagnóstico estructural si se repara."},
+ {s:"Salud",t:"Construcción y dotación de infraestructura básica de salud",tipo:"salud",trae:"Puesto o centro de salud de 350 m² para poblaciones de hasta 2.500 habitantes, organizado en módulos de consultorios, toma de muestras, servicios y áreas de apoyo.",cuando:"Puestos de salud rurales destruidos o que deben reubicarse.",adap:"Lote y servicios públicos; aval de la Dirección Territorial de Salud y habilitación de servicios."},
+ {s:"Transporte",t:"Mejoramiento de vías terciarias con placa huella",tipo:"vias",trae:"Prototipo de 1 km de placa huella con sus obras de drenaje, con alternativas según el tipo de suelo y la pendiente.",cuando:"Vías rurales dañadas por el sismo o por los deslizamientos asociados.",adap:"Topografía del tramo, fuentes de material y obras de drenaje específicas."},
+ {s:"Transporte",t:"Puentes vehiculares",tipo:"vias",trae:"Modelo de puente vehicular con diseño estándar y documentos tipo de contratación.",cuando:"Puentes colapsados o con daño estructural en vías municipales.",adap:"Estudios hidráulicos, de suelos y de cauce en cada sitio."},
+ {s:"Transporte",t:"Pavimento rígido",tipo:"vias",trae:"Pavimentación de vías urbanas locales de bajo tránsito, en cualquier pendiente.",cuando:"Calles urbanas afectadas en las cabeceras municipales.",adap:"Diseño de redes que pasan por la vía y estudio de tránsito."},
+ {s:"Vivienda",t:"Mejoramiento de vivienda rural",tipo:"vivm",trae:"Intervención de referencia para cien viviendas: baño, cocina, habitaciones, pisos y cubierta, con planos y detalle de presupuesto.",cuando:"Viviendas rurales averiadas que se pueden recuperar.",adap:"Diagnóstico de cada vivienda y ajuste del alcance según el nivel de daño."},
+ {s:"Vivienda",t:"Vivienda de interés social nueva rural",tipo:"vivn",trae:"Lineamientos y presupuesto para construir vivienda nueva en zonas rurales, con MGA parametrizada.",cuando:"Viviendas rurales destruidas o en zonas que exigen reasentamiento.",adap:"Predio, servicios y caracterización de cada hogar."},
+ {s:"Gobierno territorial",t:"Construcción de estación de bomberos",tipo:"equip",trae:"Estación de bomberos nivel dos, con la infraestructura y dotación para operar un cuerpo de bomberos.",cuando:"Estaciones afectadas o municipios que necesitan reforzar su capacidad de respuesta.",adap:"Lote con acceso vehicular y articulación con el cuerpo de bomberos."},
+ {s:"Agricultura",t:"Plaza de mercado",tipo:"equip",trae:"Modelo de plaza de mercado municipal con sus áreas comerciales y de servicios.",cuando:"Plazas de mercado afectadas, clave para la reactivación económica.",adap:"Tamaño según población y comerciantes; lote y servicios."},
+ {s:"Deporte",t:"Placa polideportiva, parque recreodeportivo y cancha sintética",tipo:"dep",trae:"Escenarios deportivos y recreativos al aire libre con diseño estándar.",cuando:"Escenarios dañados o espacios para la vida comunitaria tras el sismo.",adap:"Lote, nivelación y drenajes."},
+ {s:"Cultura",t:"Bibliotecas y escuelas de música",tipo:"cult",trae:"Equipamientos culturales con programa arquitectónico y dotación.",cuando:"Casas de la cultura o bibliotecas que deben reconstruirse.",adap:"Si el inmueble es patrimonial, se requiere un proyecto de intervención propio."},
+ {s:"Agricultura",t:"Centro de acopio de leche y trapiches paneleros",tipo:"prod",trae:"Infraestructura productiva rural con su dotación.",cuando:"Infraestructura productiva afectada en zonas lecheras o paneleras.",adap:"Volumen de producción, organización de productores y servicios."},
+ {s:"Agua y saneamiento",t:"Unidades sanitarias",tipo:"agua",trae:"Soluciones sanitarias para viviendas rurales.",cuando:"Viviendas rurales que perdieron baño o saneamiento.",adap:"Tipo de suelo y disposición de aguas residuales."}
+];
+const PT_F={s:""};
+function renderTiposGuia(){const el=$("#ptGrid");if(!el)return;
+  const cnt={};(INV||[]).forEach(x=>{const t=tipoDe(x);if(t&&madurez(x)!=="ejec")cnt[t]=(cnt[t]||0)+1});
+  const S=[...new Set(PT.map(p=>p.s))];
+  $("#ptFil").innerHTML=[["","Todos"]].concat(S.map(s=>[s,s])).map(([k,t])=>`<button type="button" data-s="${esc(k)}" aria-pressed="${PT_F.s===k}">${esc(t)}</button>`).join("");
+  el.innerHTML=PT.filter(p=>!PT_F.s||p.s===PT_F.s).map(p=>{const n=cnt[p.tipo]||0,v=Object.entries(VENT).filter(([,z])=>z[1].split(" ").includes(p.tipo)).map(([k,z])=>`<span class="vt ${k}">${z[0]}</span>`).join("");
+    return`<article class="ptcard"><span class="eyebrow">${esc(p.s)}</span><h3>${esc(p.t)}</h3>
+    <dl><dt>Qué trae</dt><dd>${esc(p.trae)}</dd><dt>Cuándo usarlo en Caldas</dt><dd>${esc(p.cuando)}</dd><dt>Qué hay que adaptar</dt><dd>${esc(p.adap)}</dd></dl>
+    <p class="vent"><b>Ventanillas:</b> ${v}</p>
+    <div class="ptfoot">${n?`<button type="button" class="btn small" data-pt="${p.tipo}">${fmt(n)} ${n===1?"proyecto":"proyectos"} del inventario</button>`:`<span class="muted">Aún sin proyectos de este tipo en el inventario</span>`}</div></article>`}).join("")}
+$("#ptFil").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!b)return;PT_F.s=b.dataset.s;renderTiposGuia()});
+$("#ptGrid").addEventListener("click",e=>{const b=e.target.closest("[data-pt]");if(!b)return;$("#invTipo").value=b.dataset.pt;location.hash="#inventario"});
 function renderInv(){
   if(!INV)return;const P=invFiltrados(),c=P.reduce((a,x)=>a+x.costo,0),f3=P.filter(esFase3).length,pm=P.filter(porMadurar);
   const PE=P.filter(x=>madurez(x)==="estudios");
