@@ -104,5 +104,58 @@
     }
     return res;
   }
-  window.XLSX = { escribir, leer };
+
+  /* XLSX.rellenar(url, celdas, nombre): descarga una copia de una plantilla (.xlsx/.xlsm) con celdas
+     de la primera hoja ya diligenciadas. Conserva estilos, validaciones y macros.
+     celdas = { "D15": "texto", "D18": 1234 } */
+  async function inflar(e) {
+    if (e.method === 0) return e.raw;
+    if (typeof DecompressionStream === 'undefined') throw new Error('Su navegador no puede generar la ficha; actualícelo.');
+    const s = new Blob([e.raw]).stream().pipeThrough(new DecompressionStream('deflate-raw'));
+    return new Uint8Array(await new Response(s).arrayBuffer());
+  }
+  const colN = c => c.split('').reduce((a, ch) => a * 26 + ch.charCodeAt(0) - 64, 0);
+  function ponerCelda(xml, ref, val) {
+    const [, cl, rw] = ref.match(/^([A-Z]+)(\d+)$/);
+    const isNum = typeof val === 'number' && isFinite(val);
+    const body = isNum ? `<v>${val}</v>` : `<is><t xml:space="preserve">${esc(val)}</t></is>`;
+    const re = new RegExp(`<c r="${ref}"(?=[ >/])([^>]*?)(?:/>|>[\\s\\S]*?</c>)`);
+    const m = xml.match(re);
+    if (m) {
+      const attrs = m[1].replace(/\s+t="[^"]*"/, '');
+      return xml.replace(re, `<c r="${ref}"${attrs}${isNum ? '' : ' t="inlineStr"'}>${body}</c>`);
+    }
+    const cell = `<c r="${ref}"${isNum ? '' : ' t="inlineStr"'}>${body}</c>`;
+    const rr = new RegExp(`<row r="${rw}"[^>]*?(?:/>|>([\\s\\S]*?)</row>)`);
+    const rm = xml.match(rr);
+    if (!rm) return xml.replace('</sheetData>', `<row r="${rw}">${cell}</row></sheetData>`);
+    if (rm[0].endsWith('/>')) return xml.replace(rm[0], rm[0].slice(0, -2) + `>${cell}</row>`);
+    let inner = rm[1], placed = false;
+    inner = inner.replace(/<c r="([A-Z]+)\d+"/g, (t, c2) => { if (!placed && colN(c2) > colN(cl)) { placed = true; return cell + t; } return t; });
+    if (!placed) inner += cell;
+    return xml.replace(rm[0], rm[0].replace(rm[1], inner));
+  }
+  async function rellenar(url, celdas, nombre) {
+    const buf = await (await fetch(url)).arrayBuffer();
+    const ents = await unzip(buf), files = [];
+    for (const name of Object.keys(ents)) {
+      let data = await inflar(ents[name]);
+      if (name === 'xl/worksheets/sheet1.xml') {
+        let xml = new TextDecoder().decode(data);
+        for (const [ref, v] of Object.entries(celdas)) if (v !== '' && v != null) xml = ponerCelda(xml, ref, v);
+        data = xml;
+      } else if (name === 'xl/workbook.xml') {
+        let xml = new TextDecoder().decode(data);
+        xml = /<calcPr[^>]*\/>/.test(xml) ? xml.replace(/<calcPr([^>]*)\/>/, (t, a) => `<calcPr${a.replace(/\s*fullCalcOnLoad="[^"]*"/, '')} fullCalcOnLoad="1"/>`) : xml.replace('</workbook>', '<calcPr fullCalcOnLoad="1"/></workbook>');
+        data = xml;
+      } else if (name === 'xl/calcChain.xml') continue;
+      files.push({ name, data });
+    }
+    const ct = files.find(f => f.name === '[Content_Types].xml');
+    if (ct) { let x = typeof ct.data === 'string' ? ct.data : new TextDecoder().decode(ct.data); ct.data = x.replace(/<Override PartName="\/xl\/calcChain\.xml"[^>]*\/>/, ''); }
+    const rel = files.find(f => f.name === 'xl/_rels/workbook.xml.rels');
+    if (rel) { let x = typeof rel.data === 'string' ? rel.data : new TextDecoder().decode(rel.data); rel.data = x.replace(/<Relationship [^>]*Target="calcChain\.xml"[^>]*\/>/, ''); }
+    const a = document.createElement('a'); a.href = URL.createObjectURL(zip(files)); a.download = nombre; document.body.appendChild(a); a.click(); a.remove();
+  }
+  window.XLSX = { escribir, leer, rellenar };
 })();

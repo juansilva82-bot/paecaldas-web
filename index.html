@@ -632,11 +632,19 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
 .fincmp td{font-size:15px;vertical-align:top}.fincmp td:first-child{font-weight:600;color:var(--teal);white-space:nowrap}
 .finsec{display:grid;gap:12px}.finsec summary{cursor:pointer;font:700 18px/1.3 var(--head);color:var(--teal);display:flex;gap:12px;align-items:center}.finsec summary i{font-style:normal;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--teal);color:#fff;font-size:15px;flex:none}.finsec p{font-size:16px;line-height:1.55;margin:12px 0 0}.finsec .finsrc{color:var(--muted,#55615f);font-size:15px}
 .fincheck{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 22px}.fincheck li{position:relative;padding:14px 16px 14px 48px;background:var(--surface);border:1px solid var(--line);border-radius:12px;font-size:16px;line-height:1.45}.fincheck li::before{content:"✓";position:absolute;left:16px;top:13px;width:22px;height:22px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700}
+.finpt .card{display:grid;gap:6px;border-top:5px solid var(--gold)}.finpt b{font:700 18px var(--head);color:var(--teal)}.finpt span{font-size:15.5px;line-height:1.5}
 .finband{background:linear-gradient(100deg,var(--teal) 0%,#0b4446 100%);color:#fff;border-radius:18px;padding:24px 26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;margin-bottom:30px}.finband h2{color:#fff;font-size:26px}.finband p{margin:8px 0 0;color:#e2eeec;font-size:16.5px;line-height:1.5}.finband .eyebrow{color:var(--gold-2)}.finband .btn.ghost{color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
 @media (max-width:1100px){.finwin{grid-template-columns:1fr}}
 @media (max-width:900px){.finkpi{grid-template-columns:repeat(2,minmax(0,1fr))}.finruta{grid-template-columns:1fr}.fincheck{grid-template-columns:1fr}.finband{grid-template-columns:1fr}}
 .oxicta .finbtns .btn.ghost{color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
 .nav a.fin{color:#7a5310;background:#fbefd6}.nav a.fin[aria-current="page"]{background:var(--gold);color:#fff}
+.mad{font:700 11.5px var(--body);padding:4px 9px;border-radius:999px}.mad.r{background:#fbe4df;color:#9b2d1d}.mad.o{background:#fde9c9;color:#8a5200}.mad.y{background:#fbf3c6;color:#6b5a00}.mad.g{background:#e3f1e7;color:#22663a}.mad.b{background:#e3ecf6;color:#1f4f82}
+.f3card .tag.tp{background:#eef0fb;color:#3b3f8f}
+.vent{font-size:13px;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}.vent em{color:var(--muted,#55615f)}.vt{font:600 12px var(--body);padding:3px 9px;border-radius:999px;color:#fff}.vt.fm{background:var(--teal)}.vt.oxi{background:var(--blue)}.vt.ali{background:var(--gold)}
+.cardacts{margin-top:10px}
+.statbtn{all:unset;cursor:pointer;display:block}.statbtn.on{outline:3px solid var(--gold);outline-offset:2px;border-radius:14px}.stat.o b{color:#b26b00}
+.invtipos{margin:26px 0}.invtipos h3{font-size:20px}.invtipos .muted{margin:6px 0 14px}
+.tipogrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}.tipocard{all:unset;cursor:pointer;display:grid;gap:6px;align-content:start;background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:12px;padding:14px 16px}.tipocard:hover{box-shadow:var(--shadow)}.tipocard.on{border-color:var(--gold);border-left-color:var(--gold);background:#fff8ea}.tipocard b{font:700 16px/1.3 var(--head);color:var(--teal)}.tipocard .tn{font-size:14.5px}.tipocard .tn i{font-style:normal;font-weight:700}.tipocard .tc{font-size:13.5px;color:var(--muted,#55615f);line-height:1.45}.tipocard .tf{display:flex;flex-wrap:wrap;gap:6px}.tipocard .tf em{font:600 12px var(--body);font-style:normal;background:#fde9c9;color:#8a5200;padding:3px 8px;border-radius:999px}.tipocard .tf em.ok{background:#e3f1e7;color:#22663a}.tipocard .tf em.m{background:var(--soft);color:var(--teal)}
 </style>
 </head>
 <body>
@@ -1061,7 +1069,7 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
     <ol class="finruta">
       <li><b>Necesidad en el PAE</b><span>La línea del PAE aprobado y la necesidad que reportó el municipio, con su soporte: EDAN, acta o informe técnico.</span></li>
       <li><b>Perfil del proyecto</b><span>Problema, objetivo, población beneficiaria, localización y costo estimado. El Formulador MGA de la plataforma guía este paso.</span></li>
-      <li class="key"><b>Estudios y diseños</b><span>Es el paso que abre la puerta a la financiación. En OxI-R su costo puede incluirse dentro del valor del proyecto.</span></li>
+      <li class="key"><b>Estudios y diseños</b><span>Es el paso que abre la puerta a la financiación. Con proyectos tipo, un mismo diseño sirve para varios municipios.</span></li>
       <li><b>Fase III</b><span>Proyecto en MGA con presupuesto, cronograma, predio, licencias y permisos, listo para viabilizar.</span></li>
       <li><b>Fuente de financiación</b><span>Fondo Milagro, banco de proyectos de OxI-R o ficha de la Alianza, sumando otros recursos públicos cuando aplique.</span></li>
     </ol>
@@ -1130,8 +1138,21 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
     <p class="sub" style="margin-top:14px">La ficha trae botones para agregar objetivos, aliados, operadores, indicadores e hitos. Para usarlos, habilite las macros al abrir el archivo en Excel.</p>
   </div></section>
 
+  <section class="band white" id="fin-tipos" style="scroll-margin-top:90px"><div class="wrap">
+    <div class="shead"><span class="n">04</span><div><h2>Proyectos tipo: un diseño para muchos municipios</h2><p>Muchos municipios necesitan lo mismo: reparar aulas, recuperar acueductos veredales, construir placa huella o reforzar puestos de salud. En vez de contratar un estudio por proyecto, se contrata un diseño tipo y se adapta a cada sitio.</p></div></div>
+    <div class="grid3 finpt">
+      <div class="card"><b>Menos costo</b><span>Un diseño se paga una vez y se replica; cada municipio solo adapta el estudio de suelos, la topografía y el predio.</span></div>
+      <div class="card"><b>Más rápido a Fase III</b><span>Los proyectos del grupo avanzan juntos y llegan al mismo tiempo a las ventanillas de financiación.</span></div>
+      <div class="card"><b>Más atractivo para financiar</b><span>Un paquete regional de proyectos iguales es más fácil de presentar al Fondo Milagro, a una empresa por OxI-R o a la Alianza.</span></div>
+    </div>
+    <h3 style="margin-top:28px;font-size:20px">Los grupos que ya se ven en el inventario</h3>
+    <p class="sub">Agrupación automática de los proyectos cargados por los municipios, según su nombre, objetivo y línea del PAE. Toque un grupo para verlo en el inventario.</p>
+    <div id="finTipos" style="margin-top:14px"><div class="empty">Cargando…</div></div>
+    <div class="note info" style="margin-top:20px"><b class="t">Punto de partida</b>El DNP ofrece proyectos tipo en sectores como educación, salud, transporte, cultura, deporte y vivienda rural en <a href="https://proyectostipo.dnp.gov.co" target="_blank" rel="noopener">proyectostipo.dnp.gov.co</a>. Sobre esa base se pueden contratar los diseños tipo de cada grupo.</div>
+  </div></section>
+
   <section class="band cream"><div class="wrap">
-    <div class="shead"><span class="n">04</span><div><h2>¿Está listo para presentar?</h2><p>Lista de chequeo para cualquier ventanilla.</p></div></div>
+    <div class="shead"><span class="n">05</span><div><h2>¿Está listo para presentar?</h2><p>Lista de chequeo para cualquier ventanilla.</p></div></div>
     <ul class="fincheck">
       <li>Responde a una línea del PAE aprobado por el Consejo (Acta n.º 09).</li>
       <li>El daño está soportado con EDAN, acta o informe técnico.</li>
@@ -1164,16 +1185,19 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
     <div class="grid4" id="invKpis"></div>
     <div class="invetapas" id="invEtapas"></div>
     <div class="invform" id="invForm"></div>
+    <div class="invtipos"><h3>Proyectos tipo: un diseño para muchos municipios</h3><p class="muted">Proyectos parecidos agrupados por tipología. Un solo diseño tipo, contratado una vez, puede servir para todos los municipios del grupo. Toque un grupo para ver sus proyectos.</p><div id="invTipos"></div></div>
     <div class="f3filters">
       <label>Subregión<select id="invSub"><option value="">Todas</option></select></label>
       <label>Municipio<select id="invMun"><option value="">Todos</option></select></label>
       <label>Línea PAE<select id="invLin"><option value="">Todas</option></select></label>
       <label>Etapa<select id="invEta"><option value="">Todas las etapas</option></select></label>
+      <label>Madurez<select id="invMad"><option value="">Todas</option></select></label>
+      <label>Proyecto tipo<select id="invTipo"><option value="">Todos</option></select></label>
       <label class="grow">Buscar<input id="invQ" type="search" placeholder="Nombre, objetivo, localización…"></label>
       <button class="btn small" type="button" id="invXlsx">Descargar Excel</button>
     </div>
     <div id="invList" class="f3list"></div>
-    <div class="note info" style="margin-top:18px"><b class="t">De dónde sale este inventario</b>Son los proyectos que cada municipio registra en su reporte del PAE, con la etapa en la que se encuentran. Los que tienen estudios y diseños definitivos aparecen también en <a href="#fase3">Proyectos Fase III</a><a href="#fase3">Proyectos Fase III</a>. La marca <em>Validado</em> indica que la Gobernación ya revisó el reporte del municipio; los demás son información reportada por el municipio, pendiente de validación.</div>
+    <div class="note info" style="margin-top:18px"><b class="t">De dónde sale este inventario</b>Son los proyectos que cada municipio registra en su reporte del PAE, con la etapa en la que se encuentran. Los que tienen estudios y diseños definitivos aparecen también en <a href="#fase3">Proyectos Fase III</a>. La marca <em>Validado</em> indica que la Gobernación ya revisó el reporte del municipio; los demás son información reportada por el municipio, pendiente de validación.</div>
   </div></section>
 </div>
 
@@ -1675,6 +1699,7 @@ function route(){
   if(v==="inicio"){renderDocs();initTabs();renderGlosario();loadPublic();}
   if(v==="fase3")loadFase3();
   if(v==="inventario")loadInv();
+  if(v==="financiar")loadInv().then(()=>{const el=$("#finTipos");if(el&&INV)el.innerHTML=tiposHTML(INV)});
   if(v==="oxi")renderOxi();
   if(v==="pueblos")renderPueblos();
   if(v==="ia")renderIA();
@@ -2429,20 +2454,63 @@ async function loadInv(){
   opt($("#invMun"),[...MUN].sort((a,b)=>a.nombre.localeCompare(b.nombre,"es")).map(m=>[m.dane,m.nombre]));
   opt($("#invLin"),LIN.map(l=>[l.id,`${l.id} · ${l.nombre}`]));
   opt($("#invEta"),ETAPA_ORD.map(e=>[e,e]).concat([["__sin","Sin etapa registrada"]]));
+  opt($("#invMad"),MAD.map(([k,t])=>[k,t]));opt($("#invTipo"),TIPOS.map(t=>[t.k,t.t]));
   renderInv();
 }
 function invFiltrados(){
   const sub=$("#invSub").value,mun=$("#invMun").value,lin=$("#invLin").value,eta=$("#invEta").value,q=$("#invQ").value.trim().toLowerCase();
-  return(INV||[]).filter(x=>(!sub||x.subregion===sub)&&(!mun||x.dane===mun)&&(!lin||x.linea===lin)&&(!eta||(eta==="__sin"?!x.etapa:x.etapa===eta))&&(!q||[x.nombre,x.objetivo,x.localizacion,x.producto,x.municipio].join(" ").toLowerCase().includes(q)))
+  const mad=$("#invMad").value,tip=$("#invTipo").value;
+  return(INV||[]).filter(x=>(!mad||madurez(x)===mad)&&(!tip||tipoDe(x)===tip)&&(!sub||x.subregion===sub)&&(!mun||x.dane===mun)&&(!lin||x.linea===lin)&&(!eta||(eta==="__sin"?!x.etapa:x.etapa===eta))&&(!q||[x.nombre,x.objetivo,x.localizacion,x.producto,x.municipio].join(" ").toLowerCase().includes(q)))
     .sort((a,b)=>a.municipio.localeCompare(b.municipio,"es")||String(a.id).localeCompare(String(b.id),"es",{numeric:true}));
 }
 const porMadurar=x=>!esFase3(x)&&!["En ejecución","Cerrado"].includes(x.etapa);
 function leFalta(x){if(!porMadurar(x))return[];const f=[];
   if(["","Idea","Perfil"].includes(x.etapa||""))f.push("Formulación MGA");
   if(x.estudios!=="Sí")f.push("Estudios y diseños");if(x.predio!=="Sí")f.push("Predio");if(x.presupuesto!=="Sí")f.push("Presupuesto");if(!x.costo)f.push("Costo estimado");return f}
+/* ===== Proyectos tipo, madurez y ventanillas (Formular para financiar) ===== */
+const TIPOS=[
+ {k:"edu",t:"Sedes educativas: reparación y reforzamiento",c:"Aulas, baterías sanitarias, comedores y cubiertas con un diseño tipo por tamaño de sede.",re:/\b(aulas?|sedes? educativas?|instituci[oó]n educativa|colegios?|escuelas?|educativ\w*|restaurante escolar|centro educativo)\b/,lin:["FAR3"],mis:"Educación"},
+ {k:"salud",t:"Puestos y centros de salud",c:"Puestos de salud rurales y centros de atención básica con un programa arquitectónico común.",re:/\b(puestos? de salud|centros? de salud|hospital\w*|e\.?s\.?e\.?|ips|salud)\b/,mis:"Salud y bienestar"},
+ {k:"agua",t:"Acueductos y saneamiento",c:"Bocatomas, tanques, redes y plantas de tratamiento veredales con especificaciones estándar.",re:/\b(acueductos?|alcantarillados?|agua potable|saneamiento|bocatomas?|tanques? de almacenamiento|ptap|ptar|redes? de agua)\b/,mis:"Vivienda e infraestructura"},
+ {k:"lad",t:"Estabilización de laderas y mitigación",c:"Muros, drenajes y obras de contención con soluciones tipo por condición del terreno.",re:/\b(laderas?|taludes?|estabiliza\w*|mitigaci[oó]n|muros? de contenci[oó]n|remoci[oó]n en masa|deslizamientos?|drenajes?)\b/,lin:["FAR1"],mis:"Vivienda e infraestructura"},
+ {k:"vias",t:"Vías rurales, placa huella y puentes",c:"Placa huella, obras de drenaje y puentes peatonales o vehiculares con diseños estándar.",re:/(\bv[ií]as?\b|\bviales?\b|placa[s]? huellas?|\bpuentes?\b|pavimenta\w*|carreteables?|caminos?)/,lin:["FAR4"],mis:"Vivienda e infraestructura"},
+ {k:"vivn",t:"Vivienda nueva y reasentamiento",c:"Vivienda rural y urbana de interés social con prototipos aprobados.",re:/\b(vivienda nueva|viviendas nuevas|construcci[oó]n de viviendas?|reasentamiento|reubicaci[oó]n|vis|vip|urbanizaci[oó]n)\b/,mis:"Vivienda e infraestructura"},
+ {k:"vivm",t:"Reparación y reforzamiento de vivienda",c:"Fichas tipo de reparación por nivel de daño, como en el banco de materiales.",re:/\b(viviendas?|mejoramientos? de vivienda|reforzamiento)\b/,lin:["FAR2","FR4"],mis:"Vivienda e infraestructura"},
+ {k:"dep",t:"Escenarios deportivos",c:"Polideportivos, canchas y coliseos con módulos tipo.",re:/\b(polideportivos?|canchas?|coliseos?|escenarios? deportivos?|placa deportiva)\b/,mis:"Vivienda e infraestructura"},
+ {k:"equip",t:"Equipamientos comunitarios e institucionales",c:"Salones comunales, plazas de mercado, estaciones de bomberos y sedes administrativas.",re:/\b(sal[oó]n comunal|casetas? comunal(es)?|centros? comunitarios?|plazas? de mercado|bomberos|alcald[ií]a|centro administrativo|cdi|hogar(es)? infantil(es)?|centro de bienestar|parques?|cementerios?|equipamientos?)\b/,lin:["FAR5"],mis:"Vivienda e infraestructura"},
+ {k:"cult",t:"Patrimonio y cultura",c:"Templos, casas de la cultura y bienes patrimoniales con protocolos de intervención comunes.",re:/\b(templos?|iglesias?|patrimonio\w*|casas? de la cultura|bibliotecas?|teatros?|museos?|cultura\w*)\b/,lin:["FAR9"],mis:"Vivienda e infraestructura"},
+ {k:"prod",t:"Reactivación productiva",c:"Centros de acopio, beneficiaderos y apoyo a negocios con un modelo de intervención replicable.",re:/\b(productiv\w*|emprend\w*|comerci\w*|agropecuari\w*|caf[eé]\w*|beneficiaderos?|centros? de acopio|turis\w*|empresari\w*)\b/,lin:["FAR8","FR6"],mis:"Reactivación económica"},
+ {k:"inst",t:"Fortalecimiento institucional",c:"Equipos, sistemas y capacidades para la gestión del riesgo con una dotación tipo.",re:/\b(fortalecimiento|gesti[oó]n del riesgo|sistemas? de alerta|dotaci[oó]n|capacidades)\b/,lin:["FAR7"],mis:"Fortalecimiento institucional"}
+];
+const _nrm=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const _TIPOS_N=TIPOS.map(t=>({...t,rn:new RegExp(_nrm(t.re.source).replace(/\[oo\]/g,"o").replace(/\[ii\]/g,"i").replace(/\[ee\]/g,"e"))}));
+function tipoDe(x){if(x._tipo!==undefined)return x._tipo;const txt=_nrm([x.nombre,x.objetivo,x.producto].join(" "));
+  let t=_TIPOS_N.find(z=>z.rn.test(txt));if(!t&&x.linea)t=_TIPOS_N.find(z=>(z.lin||[]).includes(x.linea));x._tipo=t?t.k:"";return x._tipo}
+const tipoObj=k=>TIPOS.find(t=>t.k===k);
+const MAD=[["ideas","Idea o perfil","r"],["estudios","Le faltan estudios y diseños","o"],["otros","Otros pendientes","y"],["f3","Fase III","g"],["ejec","En ejecución o cerrado","b"]];
+function madurez(x){if(esFase3(x))return"f3";if(["En ejecución","Cerrado"].includes(x.etapa))return"ejec";if(["","Idea","Perfil"].includes(x.etapa||""))return"ideas";if(x.estudios!=="Sí")return"estudios";return"otros"}
+const madTag=x=>{const m=MAD.find(z=>z[0]===madurez(x));return`<span class="mad ${m[2]}">${m[1]}</span>`};
+const VENT={fm:["Fondo Milagro","edu salud agua vivn vivm lad vias"],oxi:["OxI-R","edu salud agua vivn vias lad dep prod inst"],ali:["Alianza","edu salud agua vivn vivm lad vias dep equip cult prod inst"]};
+function ventanillas(x){const t=tipoDe(x);if(!t)return[];return Object.entries(VENT).filter(([,v])=>v[1].split(" ").includes(t)).map(([k,v])=>[k,v[0]])}
+const ventTags=x=>{const v=ventanillas(x);return v.length?`<p class="vent"><b>Ventanillas posibles:</b> ${v.map(([k,n])=>`<span class="vt ${k}">${n}</span>`).join("")}${x.via?` <em>· el municipio indicó: ${esc(x.via)}</em>`:""}</p>`:""};
+function tiposResumen(P){const G={};P.forEach(x=>{const t=tipoDe(x);if(!t||["ejec"].includes(madurez(x)))return;const g=G[t]||(G[t]={k:t,n:0,m:new Set(),c:0,sin:0,f3:0});g.n++;g.m.add(x.dane);g.c+=x.costo;if(madurez(x)==="f3")g.f3++;else if(x.estudios!=="Sí")g.sin++});
+  return Object.values(G).sort((a,b)=>b.m.size-a.m.size||b.n-a.n)}
+function tiposHTML(P,sel){const R=tiposResumen(P);if(!R.length)return'<div class="empty">Los grupos aparecerán a medida que los municipios carguen proyectos.</div>';
+  return`<div class="tipogrid">${R.map(g=>{const t=tipoObj(g.k);return`<button type="button" class="tipocard${sel===g.k?" on":""}" data-tipo="${g.k}"><b>${esc(t.t)}</b><span class="tn"><i class="num">${fmt(g.n)}</i> ${g.n===1?"proyecto":"proyectos"} en <i class="num">${fmt(g.m.size)}</i> ${g.m.size===1?"municipio":"municipios"}</span><span class="tc">${esc(t.c)}</span><span class="tf">${g.sin?`<em>${fmt(g.sin)} sin estudios y diseños</em>`:""}${g.f3?`<em class="ok">${fmt(g.f3)} en Fase III</em>`:""}${g.c?`<em class="m">${money(g.c)}</em>`:""}</span></button>`}).join("")}</div>`}
+function fichaAlianza(x){const t=tipoObj(tipoDe(x)),l=LIN.find(z=>z.id===x.linea),viv=(window.PAE_VIV_EDAN||{})[x.municipio],hoy=new Date().toLocaleDateString("es-CO",{day:"numeric",month:"long",year:"numeric"});
+  const ev=[viv!=null?`EDAN (UDEGER) con corte al 23 de noviembre de 2026: ${fmt(viv)} viviendas afectadas en ${x.municipio}.`:"",`Proyecto ${x.id} registrado por el municipio en el Plan de Acción Específico (PAE) de Caldas, aprobado por el Consejo Departamental de Gestión del Riesgo (Acta n.º 09 del 10 de septiembre de 2026)${l?`, línea ${l.id} · ${l.nombre}`:""}.`,"Fuente: plataforma paecaldas.co."].filter(Boolean).join(" ");
+  const nec=x.costo?`Costo total estimado: ${money(x.costo)}. Recursos confirmados: ${x.confirmado?money(x.confirmado):"por gestionar"}. Por financiar: ${money(Math.max(0,x.costo-x.confirmado))}.`+(x.estudios!=="Sí"?" Incluye la necesidad de estudios y diseños definitivos.":""):"";
+  const C={G4:`Nombre del proyecto: ${x.nombre}`,D15:t?t.mis:"",I15:`Alcaldía de ${x.municipio}`,D17:x.estudios==="Sí"?"Financiación":"Combinado",D18:x.costo||"",O17:"Caldas",O18:x.municipio,H21:`Alcaldía de ${x.municipio}`,
+    D26:ev,D27:nec,D32:x.objetivo,D34:[x.beneficiarios?`${fmt(x.beneficiarios)} beneficiarios`:"",x.localizacion].filter(Boolean).join(" · "),D35:x.producto,D40:x.producto||x.objetivo,
+    B55:"Proponente",C55:`Alcaldía de ${x.municipio}`,D55:"Público territorial",G55:x.confirmado?"Confirmado":"Por gestionar",
+    D83:x.producto||x.nombre,Q83:x.costo?Math.round(x.costo/1e5)/10:"",S89:x.municipio,C98:"Borrador prellenado desde la plataforma PAE Caldas: revisar y completar",C100:hoy};
+  const nom=`Ficha_Alianza_${x.municipio}_${x.id}`.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^A-Za-z0-9_]+/g,"_")+".xlsm";
+  return XLSX.rellenar("documentos/Ficha_de_proyecto_Alianza_Empresas_y_Fundaciones.xlsm",C,nom)}
 function renderInv(){
   if(!INV)return;const P=invFiltrados(),c=P.reduce((a,x)=>a+x.costo,0),f3=P.filter(esFase3).length,pm=P.filter(porMadurar);
-  $("#invKpis").innerHTML=[[fmt(P.length),"proyectos cargados",""],[fmt(pm.length),"por llevar a Fase III","g"],[fmt(f3),"ya en Fase III","b"],[money(c),"costo total reportado","v"]].map(([b,s,k])=>`<div class="stat ${k}"><b class="num">${b}</b><span>${s}</span></div>`).join("");
+  const PE=P.filter(x=>madurez(x)==="estudios");
+  $("#invKpis").innerHTML=[[fmt(P.length),"proyectos cargados",""],[fmt(pm.length),"por llevar a Fase III","g"],[fmt(PE.length),"solo les faltan estudios y diseños: los más cercanos a financiarse","o","estudios"],[fmt(f3),"ya en Fase III","b"]].map(([b,s,k,f])=>f?`<button type="button" class="stat ${k} statbtn${$("#invMad").value===f?" on":""}" data-mad="${f}"><b class="num">${b}</b><span>${s}</span></button>`:`<div class="stat ${k}"><b class="num">${b}</b><span>${s}</span></div>`).join("");
+  $("#invTipos").innerHTML=tiposHTML(INV.filter(x=>(!$("#invSub").value||x.subregion===$("#invSub").value)),$("#invTipo").value);
   const cnt={};P.forEach(x=>{const k=x.etapa||"Sin etapa registrada";cnt[k]=(cnt[k]||0)+1});
   const orden=ETAPA_ORD.concat(["Sin etapa registrada"]).filter(k=>cnt[k]),mx=Math.max(1,...orden.map(k=>cnt[k]));
   $("#invEtapas").innerHTML=orden.length?`<h3>Proyectos por etapa</h3>`+orden.map(k=>`<button type="button" class="invbar${$("#invEta").value===(k==="Sin etapa registrada"?"__sin":k)?" on":""}" data-e="${esc(k==="Sin etapa registrada"?"__sin":k)}"><span>${esc(k)}</span><i><em style="width:${Math.max(4,cnt[k]/mx*100)}%" class="${ETAPAS_FASE3.includes(k)?"f3":""}"></em></i><b class="num">${fmt(cnt[k])}</b></button>`).join(""):"";
@@ -2455,19 +2523,26 @@ function renderInv(){
     <div class="top"><span>${esc(x.municipio)} · ${esc(x.subregion)} · ${esc(x.id)}</span>${x.estado==="validado"?chip("validado"):""}</div>
     <h3>${esc(x.nombre)}</h3>
     ${x.objetivo?`<p>${esc(x.objetivo)}</p>`:""}
-    <div class="tags"><span class="tag ${esFase3(x)?"ok":""}">${esc(x.etapa||"Sin etapa registrada")}${esFase3(x)?" · Fase III":""}</span>${x.linea?`<span class="tag">${esc(lin(x.linea))}</span>`:""}${x.taxonomia?`<span class="tag">${esc(x.taxonomia)}</span>`:""}${t("Estudios",x.estudios)}${t("Predio",x.predio)}</div>
+    <div class="tags">${madTag(x)}<span class="tag">${esc(x.etapa||"Sin etapa registrada")}</span>${tipoDe(x)?`<span class="tag tp">Tipo: ${esc(tipoObj(tipoDe(x)).t)}</span>`:""}${x.linea?`<span class="tag">${esc(lin(x.linea))}</span>`:""}${x.taxonomia?`<span class="tag">${esc(x.taxonomia)}</span>`:""}${t("Estudios",x.estudios)}${t("Predio",x.predio)}</div>
     ${x.localizacion||x.beneficiarios?`<p class="muted" style="font-size:12.5px">${esc([x.localizacion,x.beneficiarios?fmt(x.beneficiarios)+" beneficiarios":""].filter(Boolean).join(" · "))}</p>`:""}
     ${porMadurar(x)?`<p class="invfalta"><b>Para llegar a Fase III:</b> ${esc(leFalta(x).join(" · "))}</p>`:""}
     <div class="money"><div><b class="num">${x.costo?money(x.costo):"—"}</b><span>costo</span></div><div><b class="num">${money(x.confirmado)}</b><span>confirmado</span></div><div><b class="num">${x.costo?money(Math.max(0,x.costo-x.confirmado)):"—"}</b><span>por financiar${x.via?" · "+esc(x.via):""}</span></div></div>
+    ${ventTags(x)}
+    ${madurez(x)!=="ejec"?`<div class="cardacts"><button type="button" class="btn ghost small" data-ficha="${esc(x.dane)}|${esc(x.id)}">Ficha de la Alianza prellenada</button></div>`:""}
   </article>`).join("")||'<div class="empty">No hay proyectos con estos filtros. Aparecerán aquí a medida que los municipios los carguen en su reporte.</div>';
 }
-["#invSub","#invMun","#invLin","#invEta"].forEach(id=>$(id).addEventListener("change",renderInv));
+["#invSub","#invMun","#invLin","#invEta","#invMad","#invTipo"].forEach(id=>$(id).addEventListener("change",renderInv));
+$("#invKpis").addEventListener("click",e=>{const b=e.target.closest("[data-mad]");if(!b)return;const m=$("#invMad");m.value=m.value===b.dataset.mad?"":b.dataset.mad;renderInv();$("#invList").scrollIntoView({behavior:"smooth",block:"start"})});
+$("#finTipos").addEventListener("click",e=>{const b=e.target.closest("[data-tipo]");if(!b)return;$("#invTipo").value=b.dataset.tipo;location.hash="#inventario"});
+$("#invTipos").addEventListener("click",e=>{const b=e.target.closest("[data-tipo]");if(!b)return;const m=$("#invTipo");m.value=m.value===b.dataset.tipo?"":b.dataset.tipo;renderInv();if(m.value)$("#invList").scrollIntoView({behavior:"smooth",block:"start"})});
+$("#invList").addEventListener("click",async e=>{const b=e.target.closest("[data-ficha]");if(!b)return;const[d,id]=b.dataset.ficha.split("|"),x=(INV||[]).find(z=>z.dane===d&&String(z.id)===id);if(!x)return;
+  const t=b.textContent;b.disabled=true;b.textContent="Generando…";try{await fichaAlianza(x)}catch(err){alert("No fue posible generar la ficha: "+err.message)}finally{b.disabled=false;b.textContent=t}});
 $("#invQ").addEventListener("input",renderInv);
 $("#invForm").addEventListener("click",e=>{const b=e.target.closest("button[data-d]");if(!b)return;const m=$("#invMun");m.value=m.value===b.dataset.d?"":b.dataset.d;renderInv();$("#invList").scrollIntoView({behavior:"smooth",block:"start"})});
 $("#invEtapas").addEventListener("click",e=>{const b=e.target.closest(".invbar");if(!b)return;const s=$("#invEta");s.value=s.value===b.dataset.e?"":b.dataset.e;renderInv()});
 $("#invXlsx").addEventListener("click",()=>{const P=invFiltrados();
-  const C=[["municipio","Municipio",16],["dane","DANE",8],["subregion","Subregión",16],["id","ID",8],["nombre","Proyecto",44],["objetivo","Objetivo",40],["producto","Producto",24],["localizacion","Localización",22],["beneficiarios","Beneficiarios",12],["etapa","Etapa",22],["fase3","Fase III",9],["falta","Le falta para Fase III",34],["linea","Línea PAE",10],["taxonomia","Taxonomía",14],["costo","Costo (pesos)",16],["confirmado","Confirmado (pesos)",16],["brecha","Por financiar (pesos)",16],["via","Vía de financiación",20],["estudios","Estudios y diseños",12],["predio","Predio",10],["presupuesto","Presupuesto",12],["validado","Reporte validado",12]];
-  XLSX.escribir([{nombre:"Inventario de proyectos",columnas:C.map(([,t,w])=>({t,w})),filas:P.map(x=>C.map(([k])=>k==="brecha"?(x.costo?Math.max(0,x.costo-x.confirmado):""):k==="fase3"?(esFase3(x)?"Sí":"No"):k==="falta"?leFalta(x).join(", "):k==="validado"?(x.estado==="validado"?"Sí":"No"):x[k]===0&&["costo","confirmado","beneficiarios"].includes(k)?"":x[k]))}],`Inventario_proyectos_PAE_Caldas_${new Date().toISOString().slice(0,10)}.xlsx`)});
+  const C=[["municipio","Municipio",16],["dane","DANE",8],["subregion","Subregión",16],["id","ID",8],["nombre","Proyecto",44],["objetivo","Objetivo",40],["producto","Producto",24],["localizacion","Localización",22],["beneficiarios","Beneficiarios",12],["etapa","Etapa",22],["fase3","Fase III",9],["madurez","Madurez",22],["tipo","Proyecto tipo",30],["ventanillas","Ventanillas posibles",28],["falta","Le falta para Fase III",34],["linea","Línea PAE",10],["taxonomia","Taxonomía",14],["costo","Costo (pesos)",16],["confirmado","Confirmado (pesos)",16],["brecha","Por financiar (pesos)",16],["via","Vía de financiación",20],["estudios","Estudios y diseños",12],["predio","Predio",10],["presupuesto","Presupuesto",12],["validado","Reporte validado",12]];
+  XLSX.escribir([{nombre:"Inventario de proyectos",columnas:C.map(([,t,w])=>({t,w})),filas:P.map(x=>C.map(([k])=>k==="brecha"?(x.costo?Math.max(0,x.costo-x.confirmado):""):k==="fase3"?(esFase3(x)?"Sí":"No"):k==="falta"?leFalta(x).join(", "):k==="madurez"?MAD.find(z=>z[0]===madurez(x))[1]:k==="tipo"?(tipoDe(x)?tipoObj(tipoDe(x)).t:""):k==="ventanillas"?ventanillas(x).map(v=>v[1]).join(", "):k==="validado"?(x.estado==="validado"?"Sí":"No"):x[k]===0&&["costo","confirmado","beneficiarios"].includes(k)?"":x[k]))}],`Inventario_proyectos_PAE_Caldas_${new Date().toISOString().slice(0,10)}.xlsx`)});
 
 /* ================= BANCO DEPARTAMENTAL (Fase III · Gobernación) ================= */
 const BD={grp:"v"};
