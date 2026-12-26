@@ -624,6 +624,18 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
 @media (max-width:900px){.hero.v2 .wrap{grid-template-columns:1fr}.q30{grid-template-columns:1fr}.funnel{grid-template-columns:1fr 1fr}.funnel>div::after{display:none}.funnel>div:last-child{grid-column:1/-1}}
 @media (max-width:700px){.dbars.wide .r{grid-template-columns:1fr;gap:4px}.dbars .bar em{white-space:normal}}
 @media (max-width:520px){.h4n{grid-template-columns:1fr 1fr;gap:8px}.h4n .n{padding:12px}.h4n .n span{font-size:13px}}
+.finkpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}.finkpi div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:14px 16px}.finkpi b{display:block;font:700 28px/1.1 var(--head);color:var(--gold-2)}.finkpi span{color:#e9f1ef;font-size:14.5px}
+.finruta{list-style:none;counter-reset:r;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;padding:0;margin:0}.finruta li{counter-increment:r;background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--teal);border-radius:14px;padding:18px 16px;display:grid;gap:8px;align-content:start}.finruta li::before{content:counter(r);font:700 30px/1 var(--head);color:var(--teal)}.finruta li b{font:700 18px/1.25 var(--head);color:var(--teal)}.finruta li span{font-size:15.5px;line-height:1.5}.finruta li.key{border-top-color:var(--gold);background:#fff8ea}.finruta li.key::before{color:var(--gold)}
+.finwin .card{display:flex;flex-direction:column;gap:10px;border-top:5px solid var(--teal)}.finwin .card:last-child{border-top-color:var(--gold)}.finwin h3{font-size:22px}.finwin h4{margin-top:8px;font-size:16px}.finwin p{font-size:16px;line-height:1.55;margin:0}
+.finhi{background:var(--soft);border-radius:12px;padding:14px 16px;font-size:15.5px;line-height:1.5}.finhi b{display:block;color:var(--teal);font-family:var(--head);margin-bottom:4px}
+.finbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.fincmp td{font-size:15px;vertical-align:top}.fincmp td:first-child{font-weight:600;color:var(--teal);white-space:nowrap}
+.finsec{display:grid;gap:12px}.finsec summary{cursor:pointer;font:700 18px/1.3 var(--head);color:var(--teal);display:flex;gap:12px;align-items:center}.finsec summary i{font-style:normal;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--teal);color:#fff;font-size:15px;flex:none}.finsec p{font-size:16px;line-height:1.55;margin:12px 0 0}.finsec .finsrc{color:var(--muted,#55615f);font-size:15px}
+.fincheck{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 22px}.fincheck li{position:relative;padding:14px 16px 14px 48px;background:var(--surface);border:1px solid var(--line);border-radius:12px;font-size:16px;line-height:1.45}.fincheck li::before{content:"✓";position:absolute;left:16px;top:13px;width:22px;height:22px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700}
+.finband{background:linear-gradient(100deg,var(--teal) 0%,#0b4446 100%);color:#fff;border-radius:18px;padding:24px 26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;margin-bottom:30px}.finband h2{color:#fff;font-size:26px}.finband p{margin:8px 0 0;color:#e2eeec;font-size:16.5px;line-height:1.5}.finband .eyebrow{color:var(--gold-2)}.finband .btn.ghost{color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
+@media (max-width:900px){.finkpi{grid-template-columns:repeat(2,minmax(0,1fr))}.finruta{grid-template-columns:1fr}.fincheck{grid-template-columns:1fr}.finband{grid-template-columns:1fr}}
+.oxicta .finbtns .btn.ghost{color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
+.nav a.fin{color:#7a5310;background:#fbefd6}.nav a.fin[aria-current="page"]{background:var(--gold);color:#fff}
 </style>
 </head>
 <body>
@@ -644,7 +656,7 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
       <span class="eyebrow">Sismo del 10 de agosto de 2026 · Reconstrucción de Caldas</span>
       <h1>¿Cómo va la reconstrucción de Caldas?</h1>
       <p class="lead">Aquí los 27 municipios reportan, con un mismo formato, qué se dañó, qué hay que hacer, cuánto cuesta y cuánto dinero ya está asegurado. La Gobernación revisa cada reporte y publica el consolidado con su fuente y su fecha.</p>
-      <div class="ctas"><a class="btn gold" href="#resumen">Ver cómo vamos</a><a class="btn ghost" href="#documento">Descargar el documento PAE</a><a class="btn ghost" href="#ingresar">Ingreso de alcaldías</a></div>
+      <div class="ctas"><a class="btn gold" href="#resumen">Ver cómo vamos</a><a class="btn gold" href="#financiar">Formular para financiar</a><a class="btn ghost" href="#documento">Descargar el documento PAE</a><a class="btn ghost" href="#ingresar">Ingreso de alcaldías</a></div>
       <span class="pill">Sismo M 7,4 · 10 de agosto de 2026</span><span class="pill">Decreto 392 · calamidad pública</span>
     </div>
     <div class="h4n" id="h4n" aria-label="Las cifras clave">
@@ -657,6 +669,7 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
 
   <section class="band white" id="resumen" aria-labelledby="h-res" style="scroll-margin-top:20px">
     <div class="wrap">
+      <div class="finband"><div><span class="eyebrow">Nueva fase de la reconstrucción</span><h2>Formular para financiar</h2><p>Los recursos llegan a los proyectos bien formulados. Conozca la ruta para llevar cada necesidad del PAE a un proyecto con estudios y diseños, y presentarlo a Obras por Impuestos para la Reconstrucción o a la Alianza de Empresas y Fundaciones Unidas por Colombia.</p></div><div class="finbtns"><a class="btn gold" href="#financiar">Ver la ruta</a><a class="btn ghost" href="documentos/Ficha_de_proyecto_Alianza_Empresas_y_Fundaciones.xlsm" download>Ficha de la Alianza</a></div></div>
       <div class="shead"><div><small class="eyebrow">En 30 segundos</small><h2 id="h-res">Lo que hay que saber</h2><p>Tres preguntas, tres respuestas. Toque los términos subrayados para ver qué significan.</p></div></div>
       <div class="q30" id="q30"></div>
       <h3 style="margin-top:34px;font-size:20px">Del daño al proyecto financiado</h3>
@@ -748,202 +761,6 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
       </div>
     </div>
   </section>
-
-  <section class="band white" id="consolidado" data-tab="municipios" aria-labelledby="h-av">
-    <div class="wrap">
-      <div class="shead"><div><small class="eyebrow">Avance del reporte municipal</small><h2 id="h-av">Avance del reporte municipal</h2><p>Estado de cada municipio en la plataforma. Las cifras son agregadas; los detalles de cada reporte son de uso de la Gobernación.</p><div class="bar4" style="margin-top:10px"></div></div></div>
-      <div class="grid4" id="pubKpis"></div>
-      <div style="display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 12px;align-items:center"><span class="chip sin">Sin iniciar</span><span class="chip dil">En diligenciamiento</span><span class="chip env">Enviado</span><span class="chip val">Validado</span><span class="muted" id="pubCorte" style="margin-left:auto;font-size:13px"></span></div>
-      <div class="mgrid" id="pubMunis"></div>
-
-      <div class="dash" id="tablero" aria-labelledby="h-dash">
-        <div class="dash-head">
-          <div><h3 id="h-dash">Tablero por municipio</h3><p class="sub">Elija un municipio o vea el agregado de todos los que ya reportaron. También puede hacer clic en la tarjeta de un municipio.</p></div>
-          <label class="dash-sel">Municipio<select id="dbMun"><option value="">Todos los municipios con reporte</option></select></label>
-        </div>
-        <div class="grid4" id="dbKpis"></div>
-        <div class="grid2" style="margin-top:18px">
-          <div class="card"><h3>Costo de las intervenciones por eje</h3><p class="sub" id="dbEjeSub">Millones de pesos · el centro muestra el total</p><div class="donutbox" id="dbEje"></div></div>
-          <div class="card"><h3>Necesidades por sector</h3><p class="sub">Número de necesidades reportadas</p><div class="donutbox" id="dbSec"></div></div>
-        </div>
-        <div class="grid2" style="margin-top:20px">
-          <div class="card"><h3>Costo por línea del PAE</h3><p class="sub">Millones de pesos · intervenciones con línea asignada</p><div class="dbars" id="dbLin"></div></div>
-          <div class="card"><h3 id="dbDTit">Costo por municipio</h3><p class="sub" id="dbDSub">Millones de pesos · intervenciones reportadas</p><div class="dbars" id="dbD"></div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band white" data-tab="danos" aria-labelledby="h-fotos">
-    <div class="wrap">
-      <div class="shead"><div><h2 id="h-fotos">Lo que estamos reconstruyendo</h2><p>Detrás de cada cifra de esta plataforma hay una vereda, una plaza o una casa que hay que levantar de nuevo.</p></div></div>
-      <div class="photos">
-        <figure><img src="img/sismo-limpieza-sm.jpg" srcset="img/sismo-limpieza-sm.jpg 900w, img/sismo-limpieza.jpg 1800w" sizes="(max-width:800px) 100vw, 40vw" alt="Vecinos retiran escombros de una casa colapsada en un municipio de Caldas" loading="lazy"><figcaption>Remoción de escombros con la comunidad<small>Ilustración</small></figcaption></figure>
-        <figure><img src="img/sismo-policia-sm.jpg" srcset="img/sismo-policia-sm.jpg 900w, img/sismo-policia.jpg 1800w" sizes="(max-width:800px) 100vw, 30vw" alt="Un policía recorre una calle con una edificación colapsada" loading="lazy"><figcaption>Seguridad en las zonas afectadas<small>Ilustración</small></figcaption></figure>
-        <figure><img src="img/sismo-rescate-sm.jpg" srcset="img/sismo-rescate-sm.jpg 900w, img/sismo-rescate.jpg 1800w" sizes="(max-width:800px) 100vw, 30vw" alt="Rescatistas caminan entre las ruinas de una iglesia y casas derrumbadas" loading="lazy"><figcaption>Búsqueda, rescate y evaluación de daños<small>Ilustración</small></figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="band white" id="recursos" data-tab="plata" aria-labelledby="h-rec" style="scroll-margin-top:90px">
-    <div class="wrap">
-      <div class="shead"><div><small class="eyebrow">Recursos de la Gobernación · 26 municipios</small><h2 id="h-rec">Lo que pone la Gobernación: $222.500 millones</h2><p>Recursos del Departamento para atender a los 26 municipios distintos de Manizales, que atiende su emergencia de forma independiente. Los $222.500 M ya incluyen el empréstito de $100.000 M aprobado por la Asamblea (Ordenanza 1021); no es un recurso adicional. Distribución preliminar del PAE departamental por línea estratégica.</p><div class="bar4" style="margin-top:10px"></div></div></div>
-      <div class="grid2" style="align-items:start">
-        <div class="card"><h3>¿De dónde sale la plata?</h3><p class="sub">Siete fuentes de financiación; la mayor es el empréstito ($100.000 M, el 45 %)</p><div class="edustack" id="recF" style="height:40px"></div><table class="t" id="recFt" style="width:100%;margin-top:14px;table-layout:fixed"></table></div>
-        <div class="card"><h3>¿En qué se invierte?</h3><p class="sub">Siete líneas estratégicas del PAE</p><div class="edustack" id="recL" style="height:40px"></div><table class="t" id="recLt" style="width:100%;margin-top:14px;table-layout:fixed"></table></div>
-      </div>
-      <div class="card" style="margin-top:20px"><h3>Lo que ya está contratado o en marcha</h3><p class="sub" id="recHsub"></p><table class="t" id="recH" style="width:100%;margin-top:12px;table-layout:fixed"></table></div>
-      <div class="card" style="margin-top:20px"><h3>Apoyo económico de la UNGRD a las familias</h3><p class="sub" id="recUsub"></p><div class="grid4" id="recU" style="margin-top:12px"></div><p class="sub" style="margin-top:14px"><b>Valor mensual del apoyo según la categoría del municipio</b></p><table class="t" id="recUt" style="width:100%;max-width:640px"></table></div>
-      <p class="srcnote" id="recSrc"></p>
-    </div>
-  <details class="card edudet" style="margin-top:18px"><summary><b>PAE departamental en el formato de la UNGRD (FR-1703)</b> <span class="muted">· 17 líneas · actualizado 10-sep-2026 · ver tabla</span></summary>
-        <p class="sub" style="margin-top:10px">Aprobado por el Consejo Departamental de Gestión del Riesgo el 13 de agosto de 2026 (versión 02, actualizada el 10 de septiembre). Seguimiento: Félix Ricardo Giraldo Delgado. Cifras en millones de pesos, para los 26 municipios distintos de Manizales.</p>
-        <div class="scroll"><table class="t"><thead><tr><th>Código</th><th>Línea</th><th class="r">Gobernación</th><th class="r">Nación y privados</th><th class="r">Total</th></tr></thead><tbody><tr><td>FR1</td><td>Ayuda humanitaria de emergencia</td><td class="r num">4.000</td><td class="r num">22.000</td><td class="r num">26.000</td></tr><tr><td>FR2</td><td>Apoyo logístico para la atención</td><td class="r num">2.200</td><td class="r num">16.500</td><td class="r num">18.700</td></tr><tr><td>FR3</td><td>Subsidio de arrendamiento</td><td class="r num">8.000</td><td class="r num">22.950</td><td class="r num">30.950</td></tr><tr><td>FR4</td><td>Banco de materiales</td><td class="r num">12.000</td><td class="r num">108.000</td><td class="r num">120.000</td></tr><tr><td>FR5</td><td>Maquinaria amarilla y pesada</td><td class="r num">3.500</td><td class="r num">14.500</td><td class="r num">18.000</td></tr><tr><td>FR6</td><td>Apoyo al sector productivo</td><td class="r num">2.000</td><td class="r num">12.000</td><td class="r num">14.000</td></tr><tr><td>FR7</td><td>Atención a animales afectados</td><td class="r num">800</td><td class="r num">4.200</td><td class="r num">5.000</td></tr><tr><td>FAR1</td><td>Estabilidad de laderas</td><td class="r num">28.000</td><td class="r num">152.000</td><td class="r num">180.000</td></tr><tr><td>FAR2</td><td>Vivienda: reparación, reconstrucción y reasentamiento</td><td class="r num">35.000</td><td class="r num">465.000</td><td class="r num">500.000</td></tr><tr><td>FAR3</td><td>Instituciones y sedes educativas</td><td class="r num">60.000</td><td class="r num">492.000</td><td class="r num">552.000</td></tr><tr><td>FAR4</td><td>Red vial</td><td class="r num">4.500</td><td class="r num">75.400</td><td class="r num">79.900</td></tr><tr><td>FAR5</td><td>Infraestructura especial y equipamiento colectivo</td><td class="r num">30.000</td><td class="r num">185.000</td><td class="r num">215.000</td></tr><tr><td>FAR6</td><td>Mesas intersectoriales para apalancar proyectos</td><td class="r num">1.500</td><td class="r num">110.000</td><td class="r num">111.500</td></tr><tr><td>FAR7</td><td>Fortalecimiento del sistema de gestión del riesgo</td><td class="r num">1.200</td><td class="r num">88.000</td><td class="r num">89.200</td></tr><tr><td>FAR8</td><td>Reactivación económica</td><td class="r num">18.000</td><td class="r num">120.000</td><td class="r num">138.000</td></tr><tr><td>FAR9</td><td>Sectores culturales</td><td class="r num">10.000</td><td class="r num">85.000</td><td class="r num">95.000</td></tr><tr><td>FAR10</td><td>Adaptación para el buen vivir</td><td class="r num">1.800</td><td class="r num">22.000</td><td class="r num">23.800</td></tr>
-        <tr><td></td><td><b>Total</b> (rehabilitación $232.650 M · reconstrucción $1.984.400 M)</td><td class="r num"><b>222.500</b></td><td class="r num"><b>1.994.550</b></td><td class="r num"><b>2.217.050</b></td></tr></tbody></table></div>
-        <p class="srcnote">Cronograma del formato: las líneas de rehabilitación (FR) van del mes 1 al 12 y las de reconstrucción (FAR) del mes 3 al 6, contados desde la aprobación. Para la primera fase se programaron $5.850 M departamentales: ayuda humanitaria $500 M, logística $250 M, arriendo $2.100 M y banco de materiales $3.000 M. El documento del PAE del 19-oct suma $2.227.050 M por un error de $10.000 M en el subtotal de reconstrucción; la suma correcta de las líneas es $2.217.050 M.</p></details>
-</section>
-
-  <section class="band" id="cartera" data-tab="plata" aria-labelledby="h-pae">
-    <div class="wrap">
-      <div class="shead"><div><small class="eyebrow">Cartera reportada frente al PAE</small><h2 id="h-pae">Cartera reportada frente al PAE</h2><p>Costo de las intervenciones reportadas por los 26 municipios distintos de Manizales, comparado con la necesidad estimada por línea en el PAE departamental (19-oct-2026). Manizales se lee aparte porque el dimensionamiento departamental cubre a los otros 26.</p></div></div>
-      <div class="cov" id="cmpCov"></div>
-      <div class="cmpctl">
-        <div class="cmplg" aria-hidden="true"><span><i class="sw rep"></i>Reportado</span><span><i class="sw esp"></i>Esperable de los municipios que ya reportaron</span><span><i class="sw pen"></i>Por reportar</span></div>
-        <div class="cmpopts"><label>Ordenar<select id="cmpOrd"><option value="pae">Orden del PAE</option><option value="brecha">Mayor brecha frente a lo esperable</option></select></label><label class="chk"><input type="checkbox" id="cmpMan"> Sumar Manizales</label></div>
-      </div>
-      <div class="grid2">
-        <div class="card"><h3>Eje 1 · Rehabilitación</h3><p class="sub">Millones de pesos · haga clic en una línea para ver qué municipios aportan</p><div class="cmp" id="cmpE1" style="margin-top:14px"></div></div>
-        <div class="card"><h3>Eje 2 · Reconstrucción resiliente</h3><p class="sub">Millones de pesos · haga clic en una línea para ver qué municipios aportan</p><div class="cmp" id="cmpE2" style="margin-top:14px"></div></div>
-      </div>
-      <div class="card" id="cmpSinCard" style="margin-top:20px"><h3>Cartera por clasificar</h3><p class="sub">Intervenciones que el municipio reportó sin elegir línea del PAE (FR o FAR). Mientras no se clasifiquen, no aparecen en las barras de arriba. Cada municipio las clasifica en <b>3 · Intervenciones</b>.</p><div id="cmpSin" style="margin-top:12px"></div></div>
-      <div class="grid4" style="margin-top:20px" id="pubTot"></div>
-      <div class="card" id="gapCard" style="margin-top:20px">
-        <small class="eyebrow" style="font:700 11px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)">Brecha de financiación</small>
-        <h3 id="gapTit" style="font-size:22px;margin-top:4px">Brecha de financiación de los proyectos</h3>
-        <p class="sub">Costo de los proyectos que reportaron los municipios frente a los recursos que ya tienen confirmados. Lo que falta es lo que hay que gestionar con la Nación, el SGR, Obras por Impuestos, la cooperación o el sector privado.</p>
-        <div class="gap" id="gapTot" style="margin-top:14px"></div>
-        <div class="grid2" style="margin-top:22px">
-          <div><h3 style="font-size:16px">Por municipio</h3><p class="sub">Los 10 con mayor brecha</p><div class="gap" id="gapMun" style="margin-top:10px"></div></div>
-          <div><h3 style="font-size:16px">Por vía de financiación</h3><p class="sub">Vía que el municipio eligió para cada proyecto</p><div class="gap" id="gapVia" style="margin-top:10px"></div>
-            <h3 style="font-size:16px;margin-top:20px">Cartera por plazo</h3><p class="sub">Costo de las intervenciones según cuándo se ejecutan</p><div class="gap" id="gapPl" style="margin-top:10px"></div></div>
-        </div>
-      </div>
-      <div class="note info" style="margin-top:18px"><b class="t">Eje 3 · Reducción del riesgo y reconstrucción segura</b>Es transversal: no tiene líneas ni valores propios. Sus medidas se registran dentro de las intervenciones de los ejes 1 y 2, marcando la casilla correspondiente.</div>
-    </div>
-  </section>
-
-  <section class="band cream" id="banco" data-tab="respuesta" aria-labelledby="h-bm" style="scroll-margin-top:90px">
-    <div class="wrap">
-      <div class="shead"><div><small class="eyebrow">Iniciativa destacada de la Gobernación</small><h2 id="h-bm">Banco de Materiales: de la ayuda humanitaria a la vivienda reforzada</h2><p>Materiales homologados que llegan a cada vivienda según el daño real, con un recorrido trazable desde la ficha EDAN hasta la obra revisada por una cuadrilla técnica.</p><div class="bar4" style="margin-top:10px"></div></div></div>
-      <div class="bmk" id="bmKpis"></div>
-      <div class="bmfases" aria-label="Dónde actúa el Banco de Materiales">
-        <div><span>Fase 1</span><b>Atención inmediata</b><p>Respuesta en las primeras horas y días tras el sismo.</p></div>
-        <div class="aqui"><span>Fase intermedia · aquí actúa</span><b>Banco de Materiales</b><p>Estabilización, apuntalamiento y reforzamiento de viviendas con materiales homologados y acompañamiento técnico.</p></div>
-        <div><span>Fase 3</span><b>Soluciones definitivas</b><p>Reubicación o reposición de la vivienda.</p></div>
-      </div>
-      <h3 style="margin-top:30px;font-size:20px">El recorrido de un kit de materiales, paso a paso</h3>
-      <ol class="bmruta">
-        <li><b>Evaluación del daño</b><span>Ficha EDAN de la vivienda</span></li>
-        <li><b>Registro</b><span>Registro Único de Damnificados (RUD)</span></li>
-        <li><b>Validación</b><span>El CMGRD verifica que el predio sea elegible</span></li>
-        <li><b>Orden de despacho</b><span>Digital y georreferenciada</span></li>
-        <li><b>Entrega</b><span>En un nodo subregional o en una ferretería en convenio</span></li>
-        <li><b>Obra acompañada</b><span>Una cuadrilla técnica valida la instalación</span></li>
-      </ol>
-      <div class="grid2" style="margin-top:24px;align-items:start">
-        <div class="card"><h3>Cuatro componentes</h3>
-          <ul class="bmcomp">
-            <li><b>Logística descentralizada.</b> Centros de acopio en nodos subregionales y convenios con ferreterías locales, para no saturar Manizales.</li>
-            <li><b>Recursos blindados.</b> Subcuentas del Fondo Departamental de Gestión del Riesgo o esquemas fiduciarios con apoyo de InfiCaldas.</li>
-            <li><b>Focalización y control digital.</b> Tablero georreferenciado que cruza el EDAN, el RUD y las órdenes de despacho.</li>
-            <li><b>Acompañamiento de obra.</b> Arquitectos, ingenieros y maestros de obra que revisan que el material quede bien instalado.</li>
-          </ul></div>
-        <div class="card"><h3>Qué cambia frente a la ayuda tradicional</h3>
-          <div class="scroll"><table class="t bmcmp"><thead><tr><th>Respuesta tradicional</th><th>Banco de Materiales</th></tr></thead><tbody>
-            <tr><td>Subsidios en dinero fragmentados</td><td>Materiales según la severidad real del daño</td></tr>
-            <tr><td>Materiales sin estándar técnico</td><td>Insumos homologados según la NSR-10 y la vivienda tradicional caldense</td></tr>
-            <tr><td>Precios expuestos a la especulación</td><td>Tarifas de emergencia pactadas con cementeras, ladrilleras y ferreterías</td></tr>
-            <tr><td>Sin rastro de la entrega</td><td>Trazabilidad digital del EDAN a la entrega</td></tr>
-            <tr><td>Autoconstrucción sin apoyo</td><td>Obra validada por cuadrillas técnicas</td></tr>
-          </tbody></table></div></div>
-      </div>
-      <div class="ctas" style="margin-top:20px"><a class="btn gold" href="documentos/Banco_de_Materiales_Caldas.pdf" target="_blank" rel="noopener">Ver la ficha del Banco de Materiales (PDF)</a></div>
-      <p class="srcnote">Fuente: Gobernación de Caldas, «Banco de Materiales para la Reconstrucción y Recuperación Post-Sismo». Lideran la Secretaría de Vivienda y Territorio y la UDEGERD; los CMGRD y las alcaldías ejecutan en terreno. Las cifras de avance muestran su fuente y su fecha de corte.</p>
-    </div>
-  </section>
-
-  <section class="band cream" id="vivienda" data-tab="respuesta" aria-labelledby="h-viv" style="scroll-margin-top:90px">
-    <div class="wrap">
-      <div class="shead"><div><small class="eyebrow">Vivienda y demoliciones · balance de la Secretaría de Vivienda y Territorio</small><h2 id="h-viv">Vivienda: cuánto se necesita, qué está en marcha y qué falta</h2><p>Balance de los 26 municipios distintos de Manizales, que atiende su emergencia de forma independiente, más el proyecto Reserva Santa María de la Gobernación en Manizales. Remitido al Fondo Milagro para gestionar los recursos.</p><div class="bar4" style="margin-top:10px"></div></div></div>
-      <div class="bmk" id="vivKpis"></div>
-      <div class="card" style="margin-top:20px"><h3>Los cuatro componentes</h3><p class="sub">Verde: unidades atendidas o con fuente identificada. Naranja: pendientes de financiación.</p><div class="vivcomp" id="vivComp"></div></div>
-      <div class="grid2" style="margin-top:20px;align-items:start">
-        <div class="card"><h3>Casas del campo: quién las paga</h3><p class="sub">663 viviendas rurales destruidas · $99,8 millones por vivienda</p><div class="edustack" id="vivRur"></div><div class="edulg" id="vivRurLg"></div><p class="sub" style="margin-top:10px;padding:8px 10px;background:#fff6e6;border-radius:8px;font-size:13px"><b>Valor por casa por aclarar:</b> la carta de la Secretaría usa $99,8 millones por vivienda; el proyecto de las 29 casas del Departamento (BPID AMB-E-260098, $1.926,3 millones) da unos $66,4 millones.</p>
-          <h3 style="margin-top:22px">Casas averiadas: dos caminos</h3><p class="sub" id="vivMejSub"></p><div class="vivopt" id="vivMej"></div></div>
-        <div class="card"><h3>Casas de los pueblos: dónde ya hay lote</h3><p class="sub" id="vivLotSub"></p><div class="scroll"><table class="t" id="vivLotes"></table></div><p class="sub muted" style="margin-top:10px" id="vivSM"></p></div>
-      </div>
-      <div class="card" style="margin-top:20px"><h3>Demoliciones: 393 edificaciones en 12 municipios</h3><p class="sub">Inventario reportado por los municipios y remitido al Fondo Milagro con el oficio S.V 1198 (17 de noviembre). El costo total se establecerá en la estructuración.</p>
-        <div class="scroll"><table class="t" id="vivDem"></table></div>
-        <div class="grid2" style="margin-top:16px;align-items:start"><div><h4 style="margin:0 0 8px">¿Qué hay que demoler?</h4><div class="dbars" id="vivUsos"></div></div><div><h4 style="margin:0 0 8px">Valores reportados por los municipios</h4><div id="vivVal"></div></div></div></div>
-      <div class="card" style="margin-top:20px"><h3>¿En qué va el trámite de cada demolición?</h3><p class="sub" id="vivTrSub"></p><div class="grid4" id="vivTrK" style="margin-top:12px"></div><div class="scroll" style="margin-top:16px"><table class="t" id="vivTr"></table></div><p class="sub muted" style="margin-top:10px" id="vivTrNota"></p></div>
-      <div class="card" style="margin-top:20px"><h3>Cruce con el empréstito departamental (Ordenanza 1021 de 2026)</h3><p class="sub" id="vivEmpSub"></p>
-        <div class="grid2" style="align-items:start"><div><h4 style="margin:0 0 8px">Componentes de vivienda del balance</h4><div class="scroll"><table class="t" id="vivEmpComp"></table></div></div>
-        <div><h4 style="margin:0 0 8px">Proyectos del empréstito en los municipios con demoliciones</h4><div class="scroll"><table class="t" id="vivEmpMun"></table></div></div></div>
-        <p class="sub muted" style="margin-top:10px" id="vivEmpNota"></p></div>
-      <p class="srcnote" id="vivSrc"></p>
-    </div>
-  </section>
-
-  <section class="band white" id="educacion" data-tab="respuesta" aria-labelledby="h-edu" style="scroll-margin-top:90px">
-    <div class="wrap">
-      <div class="shead"><div><small class="eyebrow">Sedes educativas · plan de acción de la Gobernación</small><h2 id="h-edu">Colegios: cómo quedaron y en qué va su recuperación</h2><p id="eduLead">Revisión sede por sede de los colegios oficiales de los 26 municipios no certificados, cuya educación administra la Secretaría de Educación departamental. Manizales tiene su propia secretaría de educación y no está incluida.</p><div class="bar4" style="margin-top:10px"></div></div></div>
-      <div class="card" id="eduAct" style="margin-bottom:20px;border-left:6px solid var(--gold)"></div>
-      <div class="bmk" id="eduKpis"></div>
-      <div class="card" style="margin-top:20px"><h3>¿Cómo quedaron las sedes?</h3><p class="sub">Número de sedes según el nivel de afectación del censo del sismo</p><div class="edustack" id="eduNiv"></div><div class="edulg" id="eduNivLg"></div></div>
-      <div class="grid2" style="margin-top:20px;align-items:start">
-        <div class="card"><h3>¿Qué se va a hacer?</h3><p class="sub">Plan de acción por sede</p><div id="eduPlan"></div></div>
-        <div class="card"><h3>¿En qué va cada sede?</h3><p class="sub">Estado de la intervención</p><div class="dbars" id="eduEst"></div>
-          <h3 style="margin-top:22px">¿Quién está interviniendo?</h3><p class="sub">Sedes con intervención reportada</p><div class="dbars" id="eduQuien"></div></div>
-      </div>
-      <div class="note warn" id="eduAlerta" style="margin-top:20px"></div>
-      <div class="card" style="margin-top:20px"><h3>Por municipio</h3><p class="sub">Ordenado por sedes que esperan estudios y diseños. Haga clic en un encabezado para ordenar.</p>
-        <div class="scroll"><table class="t" id="eduMunT"></table></div></div>
-      <div class="card" style="margin-top:20px;border-left:6px solid var(--teal,#007A82)"><h3></div>
-      <details class="card edudet" style="margin-top:18px"><summary><b>Registro Único de Damnificados (RUD) por municipio</b> <span class="muted">· corte 4-sep-2026 · ver tabla</span></summary>
-        <p class="sub" style="margin-top:10px">Familias y personas inscritas en el RUD de la UNGRD y estado de sus viviendas.</p>
-        <div class="scroll"><table class="t" id="rudT"></table></div></details>
-      <details class="card edudet" style="margin-top:12px"><summary><b>Sector agropecuario: fincas y beneficiaderos</b> <span class="muted">· 25 municipios · ver tabla</span></summary>
-        <div class="grid4" style="margin-top:12px" id="agroK"></div>
-        <div class="scroll" style="margin-top:10px"><table class="t" id="agroT"></table></div>
-        <p class="srcnote" id="agroN"></p></details>
-      <details class="card edudet" style="margin-top:12px"><summary><b>Comercio afectado: censo empresarial</b> <span class="muted">· 568 empresarios caracterizados · ver detalle</span></summary>
-        <p class="sub" style="margin-top:10px">Censo de las Cámaras de Comercio de Manizales por Caldas, La Dorada y Chinchiná, depurado por la Secretaría de Desarrollo, Empleo e Innovación. Solo cifras agregadas, sin datos personales.</p>
-        <div class="grid4" style="margin-top:12px"><div class="stat"><b class="num">129</b><span>con daño severo o estructural (205 con daño moderado)</span></div><div class="stat"><b class="num">194</b><span>con la actividad suspendida (150) o cerrados (44)</span></div><div class="stat"><b class="num">391</b><span>sin póliza de seguro</span></div><div class="stat"><b class="num">4.578</b><span>empresarios con pérdidas según «Es Natural Ayudar a Caldas»</span></div></div>
-        <div class="scroll" style="margin-top:10px"><table class="t"><thead><tr><th>Municipio</th><th class="r">Empresarios caracterizados</th></tr></thead><tbody><tr><td>Riosucio</td><td class="r">101</td></tr><tr><td>San José</td><td class="r">87</td></tr><tr><td>Villamaría</td><td class="r">75</td></tr><tr><td>Chinchiná</td><td class="r">57</td></tr><tr><td>Viterbo</td><td class="r">55</td></tr><tr><td>Aguadas (22 en Arma)</td><td class="r">42</td></tr><tr><td>Anserma</td><td class="r">32</td></tr><tr><td>Salamina</td><td class="r">20</td></tr><tr><td>Belalcázar</td><td class="r">18</td></tr><tr><td>Risaralda</td><td class="r">15</td></tr><tr><td>Marulanda</td><td class="r">13</td></tr><tr><td>Neira</td><td class="r">11</td></tr><tr><td>Aranzazu</td><td class="r">11</td></tr><tr><td>Otros 9 municipios</td><td class="r">31</td></tr><tr><td><b>Total</b></td><td class="r"><b>568</b></td></tr></tbody></table></div>
-        <p class="srcnote">Fuente: Secretaría de Desarrollo, Empleo e Innovación (noviembre de 2026).</p></details>
-      <details class="card edudet" style="margin-top:12px"><summary><b>EDAN por municipio e infraestructura afectada</b> <span class="muted">· corte 23-nov-2026 · ver tablas</span></summary>
-        <div class="grid2" style="margin-top:12px"><div class="scroll"><table class="t" id="edanT"></table></div><div class="scroll"><table class="t" id="edanI"></table></div></div>
-        <p class="srcnote">Fuente: UDEGER, reporte cuantitativo de afectaciones EDAN con corte al 23 de noviembre de 2026. No se reportan personas desaparecidas. El único proceso de remoción en masa activo asociado al sismo está en el corregimiento de Arma (Aguadas), con viviendas afectadas (UDEGER, 26-nov).</p></details>
-    </div>
-  </section>
-
-  <section class="band cream" id="pais" data-tab="danos" aria-labelledby="h-pais" style="scroll-margin-top:90px">
-    <div class="wrap">
-      <div class="shead"><div><small class="eyebrow">Caldas en el PAE nacional</small><h2 id="h-pais">Caldas reúne el 6 % de las personas afectadas del país y el 8,2 % del valor del plan nacional</h2><p>El sismo del 10 de agosto afectó a 778.281 personas en 16 departamentos. Así se ve Caldas dentro del Plan de Acción Específico nacional de la UNGRD, que suma $58,29 billones para 2026–2030.</p><div class="bar4" style="margin-top:10px"></div></div></div>
-      <div class="natgrid">
-        <div class="stat"><b class="num">45.321</b><span>personas inscritas en el Registro Único de Damnificados</span><em class="det">22.130 familias · 5.º departamento del país por población afectada</em></div>
-        <div class="stat"><b class="num">23.557</b><span>viviendas afectadas</span><em class="det">20.701 averiadas y 2.856 destruidas · EDAN del 23 de noviembre</em></div>
-        <div class="stat b"><b class="num">711</b><span>sedes educativas afectadas en los 26 municipios</span><em class="det">de 975 sedes · 73.367 estudiantes · 3.er departamento del país en el sector</em></div>
-        <div class="stat g"><b class="num">$4,80 b</b><span>programados para Caldas en el PAE nacional</span><em class="det">6.º departamento · $1,22 billones en 2026–2027 y $3,57 billones en 2028–2030</em></div>
-      </div>
-      <div class="grid2" style="margin-top:20px">
-        <div class="card"><h3>Personas afectadas por departamento</h3><p class="sub">Porcentaje del total nacional · RUD</p><div class="hbx" id="natPer"></div></div>
-        <div class="card"><h3>Valor del PAE nacional por departamento</h3><p class="sub">Billones de pesos · 2026–2030</p><div class="hbx" id="natPae"></div></div>
-      </div>
-      <p class="srcnote">Fuente: UNGRD, <a href="https://portal.gestiondelriesgo.gov.co/pae" target="_blank" rel="noopener">PAE Sismo 2026</a> (<a href="https://portal.gestiondelriesgo.gov.co/pae/Documents/PAE-SISMO-2026.pdf" target="_blank" rel="noopener">documento</a>), tablas de población y valor por departamento. Las cifras de Caldas son las del informe a la Comisión Accidental: EDAN del 23 de noviembre, RUD consolidado y Secretaría de Educación.</p>
-    </div>
-  </section>
-
 
   <section class="band white" id="consolidado" data-tab="municipios" aria-labelledby="h-av">
     <div class="wrap">
@@ -1219,6 +1036,106 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
       <div class="glosario" id="glosarioList"></div>
     </div>
   </section>
+</div>
+
+<!-- =================== FORMULAR PARA FINANCIAR =================== -->
+<div id="v-financiar" data-view hidden>
+  <section class="hero photo" style="--img:url(img/respuesta-equipo.jpg)"><div class="wrap" style="grid-template-columns:1fr">
+    <div>
+      <span class="eyebrow">Nueva fase de la reconstrucción</span>
+      <h1>Formular para financiar</h1>
+      <p class="lead">Caldas pasa de reportar daños a estructurar proyectos. Los recursos llegan a los proyectos bien formulados: aquí está la ruta para convertir una necesidad del PAE en un proyecto listo para presentar a Obras por Impuestos para la Reconstrucción (OxI-R) o a la Alianza de Empresas y Fundaciones Unidas por Colombia.</p>
+      <div class="ctas"><a class="btn gold" href="#fin-ruta" onclick="event.preventDefault();document.getElementById('fin-ruta').scrollIntoView({behavior:'smooth'})">Ver la ruta</a><a class="btn ghost" href="documentos/Ficha_de_proyecto_Alianza_Empresas_y_Fundaciones.xlsm" download>Descargar la ficha de la Alianza</a><a class="btn ghost" href="#inventario">Inventario de proyectos</a></div>
+      <div class="finkpi">
+        <div><b>10</b><span>líneas de inversión en OxI-R</span></div>
+        <div><b>50 %</b><span>del impuesto de renta puede pagarse con obras</span></div>
+        <div><b>$130.000 M</b><span>comprometidos por la Alianza de Empresas y Fundaciones</span></div>
+        <div><b>15 días</b><span>hábiles para conceptuar la viabilidad en OxI-R</span></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="band white" id="fin-ruta" style="scroll-margin-top:90px"><div class="wrap">
+    <div class="shead"><span class="n">01</span><div><h2>La ruta: de la necesidad al proyecto financiado</h2><p>Cinco pasos. La plataforma acompaña los tres primeros; los formuladores asignados desde el inventario ayudan a cada municipio a llegar al cuarto.</p></div></div>
+    <ol class="finruta">
+      <li><b>Necesidad en el PAE</b><span>La línea del PAE aprobado y la necesidad que reportó el municipio, con su soporte: EDAN, acta o informe técnico.</span></li>
+      <li><b>Perfil del proyecto</b><span>Problema, objetivo, población beneficiaria, localización y costo estimado. El Formulador MGA de la plataforma guía este paso.</span></li>
+      <li class="key"><b>Estudios y diseños</b><span>Es el paso que abre la puerta a la financiación. En OxI-R su costo puede incluirse dentro del valor del proyecto.</span></li>
+      <li><b>Fase III</b><span>Proyecto en MGA con presupuesto, cronograma, predio, licencias y permisos, listo para viabilizar.</span></li>
+      <li><b>Fuente de financiación</b><span>Radicación en el banco de proyectos de OxI-R o presentación con la ficha de la Alianza, sumando recursos públicos cuando aplique.</span></li>
+    </ol>
+    <div class="note info" style="margin-top:22px"><b class="t">Regla de la plataforma</b>Un proyecto cuenta como Fase III solo cuando tiene estudios y diseños definitivos. Por eso los proyectos en idea o perfil son la primera tarea de los formuladores.</div>
+  </div></section>
+
+  <section class="band cream"><div class="wrap">
+    <div class="shead"><span class="n">02</span><div><h2>Dos ventanillas para la reconstrucción</h2><p>Mecanismos creados o activados después del sismo del 10 de agosto de 2026 para que la inversión privada llegue a los municipios afectados.</p></div></div>
+    <div class="grid2 finwin">
+      <article class="card">
+        <span class="eyebrow">Inversión privada con cargo al impuesto de renta</span>
+        <h3>Obras por Impuestos para la Reconstrucción (OxI-R)</h3>
+        <p>Las empresas con ingresos brutos desde 33.610 UVT pueden pagar hasta el 50 % de su impuesto de renta ejecutando proyectos en los territorios afectados por el sismo. Lo crea el Decreto Legislativo 1389 de 2026, y su Manual Operativo se adoptó con la Resolución conjunta ART–DNP 2969 de 2026.</p>
+        <h4>Qué financia</h4>
+        <div class="oxichips"><span>Vivienda VIS y VIP</span><span>Educación pública</span><span>Salud pública</span><span>Agua potable y saneamiento</span><span>Energía y servicios públicos</span><span>Vías, puentes y transporte</span><span>TIC y servicios esenciales</span><span>Bienes públicos rurales y productivos</span><span>Infraestructura deportiva</span><span>Gestión del riesgo</span></div>
+        <div class="finhi"><b>Incluye estudios y diseños</b>Los costos de estructuración, estudios y diseños pueden reconocerse dentro del valor total del proyecto cuando son necesarios y están soportados, en las condiciones del Manual Operativo.</div>
+        <h4>Cómo se presenta</h4>
+        <p>Banco de proyectos de OxI-R administrado por la Agencia de Renovación del Territorio (ART), articulado con la PIIP. Los conceptos de viabilidad se emiten en 15 días hábiles desde la radicación completa, y el DNP da el concepto definitivo.</p>
+        <div class="finbtns"><a class="btn" href="#oxi">Portafolio OxI-R de Caldas</a><a class="btn ghost" href="https://www.renovacionterritorio.gov.co/obras-por-impuestos-para-la-reconstruccion" target="_blank" rel="noopener">Manual y formatos (ART)</a></div>
+      </article>
+      <article class="card">
+        <span class="eyebrow">Empresas, fundaciones y gremios</span>
+        <h3>Alianza de Empresas y Fundaciones Unidas por Colombia</h3>
+        <p>Una alianza que reúne a la Fundación Santo Domingo, la Asociación de Fundaciones Empresariales, la ANDI, Camacol, Confecámaras y la Federación Nacional de Cafeteros, entre otros. Su equipo técnico analiza la información de los territorios y recibe proyectos; cada aliado financia desde su propia organización.</p>
+        <h4>Misiones</h4>
+        <div class="oxichips"><span>Vivienda e infraestructura</span><span>Salud y bienestar</span><span>Educación</span><span>Reactivación económica</span><span>Fortalecimiento institucional</span></div>
+        <div class="finhi"><b>Tipos de apoyo</b>Financiación, asistencia técnica o una combinación de ambas, con aportes en efectivo o en especie entre 2026 y 2028.</div>
+        <h4>Cómo se presenta</h4>
+        <p>Con la ficha de proyecto de la Alianza: siete secciones que van del problema y su evidencia al presupuesto por aliado, los indicadores y los hitos mensuales.</p>
+        <div class="finbtns"><a class="btn" href="documentos/Ficha_de_proyecto_Alianza_Empresas_y_Fundaciones.xlsm" download>Descargar la ficha (Excel)</a><a class="btn ghost" href="#fin-ficha" onclick="event.preventDefault();document.getElementById('fin-ficha').scrollIntoView({behavior:'smooth'})">Cómo diligenciarla</a></div>
+      </article>
+    </div>
+    <div class="card" style="margin-top:22px"><h3>Las dos ventanillas, lado a lado</h3>
+      <div class="scroll"><table class="t fincmp"><thead><tr><th></th><th>OxI-R</th><th>Alianza de Empresas y Fundaciones</th></tr></thead><tbody>
+        <tr><td>Quién pone los recursos</td><td>Empresas contribuyentes, con cargo a su impuesto de renta</td><td>Empresas y fundaciones aliadas, con recursos propios</td></tr>
+        <tr><td>Qué se presenta</td><td>Proyecto de inversión para el banco de proyectos de la ART</td><td>Ficha de proyecto de la Alianza</td></tr>
+        <tr><td>Estudios y diseños</td><td>Pueden incluirse en el valor del proyecto</td><td>Pueden solicitarse como asistencia técnica o financiación</td></tr>
+        <tr><td>Aportes</td><td>Obra entregada y recibida a satisfacción</td><td>Efectivo o especie, por año y por aliado</td></tr>
+        <tr><td>Acompañamiento en Caldas</td><td>Programa de Obras por Impuestos de la Gobernación</td><td>Equipo Coordinador de la Reconstrucción</td></tr>
+      </tbody></table></div>
+    </div>
+  </div></section>
+
+  <section class="band white" id="fin-ficha" style="scroll-margin-top:90px"><div class="wrap">
+    <div class="shead"><span class="n">03</span><div><h2>Cómo diligenciar la ficha de la Alianza</h2><p>Sección por sección, con el dato que se pide y dónde encontrarlo en esta plataforma.</p></div></div>
+    <div class="finsec">
+      <details class="card" open><summary><i>1</i>Información general</summary><p>Misión, entidad proponente y su tipo, tipo de apoyo, valor del proyecto, duración en meses, mes de inicio y de finalización, municipios impactados y personas de contacto.</p><p class="finsrc">En la plataforma: el reporte municipal y el <a href="#inventario">inventario de proyectos</a> traen la línea del PAE, el costo y la etapa de cada proyecto.</p></details>
+      <details class="card"><summary><i>2</i>Contextualización</summary><p>Problema, necesidad u oportunidad; evidencia y fuentes; por qué se necesita financiación; y qué pasa si no se interviene.</p><p class="finsrc">En la plataforma: <a href="#danos">EDAN con corte al 23 de noviembre de 2026</a>, RUD, censo de sedes educativas y el <a href="#documento">documento PAE</a> aprobado por el Consejo.</p></details>
+      <details class="card"><summary><i>3</i>Objetivos y alcance</summary><p>Objetivo general, valor estratégico, beneficiarios directos, componentes incluidos, exclusiones y legado. Hasta 8 objetivos específicos, con pesos que deben sumar 100 %.</p><p class="finsrc">Consejo: un objetivo específico por componente del presupuesto facilita las secciones 5 y 6.</p></details>
+      <details class="card"><summary><i>4</i>Implementación y sostenibilidad</summary><p>Operador de cada componente, estado de la gestión (por gestionar, en conversación o confirmado), si su labor es paga, por qué se eligió y quién asume la operación después.</p><p class="finsrc">Consejo: nombre desde el inicio a la entidad que mantendrá la obra o el servicio.</p></details>
+      <details class="card"><summary><i>5</i>Presupuesto</summary><p>Aportes de cada aliado o proponente en efectivo y en especie para 2026, 2027 y 2028; flujo mensual; y presupuesto por componente en millones de pesos. Los aportes no pueden superar el valor del proyecto.</p><p class="finsrc">En la plataforma: costos y recursos asegurados de cada proyecto en la <a href="#cartera">Cartera Única</a>.</p></details>
+      <details class="card"><summary><i>6</i>Resultados esperados</summary><p>Por cada objetivo: indicador, fórmula, línea base, meta, unidad, medio de verificación, responsable y territorio. Además, hitos medibles por mes.</p><p class="finsrc">Consejo: use como línea base las cifras oficiales con su fecha de corte.</p></details>
+      <details class="card"><summary><i>7</i>Soporte y control interno</summary><p>Quién diligencia la ficha, su cargo y la fecha.</p></details>
+    </div>
+    <p class="sub" style="margin-top:14px">La ficha trae botones para agregar objetivos, aliados, operadores, indicadores e hitos. Para usarlos, habilite las macros al abrir el archivo en Excel.</p>
+  </div></section>
+
+  <section class="band cream"><div class="wrap">
+    <div class="shead"><span class="n">04</span><div><h2>¿Está listo para presentar?</h2><p>Lista de chequeo para cualquier ventanilla.</p></div></div>
+    <ul class="fincheck">
+      <li>Responde a una línea del PAE aprobado por el Consejo (Acta n.º 09).</li>
+      <li>El daño está soportado con EDAN, acta o informe técnico.</li>
+      <li>Tiene estudios y diseños definitivos, o su costo está incluido en el proyecto.</li>
+      <li>Presupuesto por componente y cronograma por meses.</li>
+      <li>Predio, licencias y permisos resueltos, o con su ruta definida.</li>
+      <li>Certificación de que no tiene doble financiación.</li>
+      <li>Responsable de la operación y el mantenimiento.</li>
+      <li>Indicadores con línea base, meta y medio de verificación.</li>
+    </ul>
+    <div class="oxicta" style="margin-top:26px">
+      <div><h3>Acompañamiento para los municipios</h3><p>La Gobernación asigna formuladores a los proyectos del inventario para llevarlos a Fase III, y el Formulador MGA de la plataforma guía a cada alcaldía paso a paso.</p></div>
+      <div class="finbtns"><a class="btn gold" href="#inventario">Ver el inventario</a><a class="btn ghost" href="#ingresar">Ingreso de alcaldías</a></div>
+    </div>
+    <p class="srcnote" style="margin-top:18px">Fuentes: Agencia de Renovación del Territorio, Obras por Impuestos para la Reconstrucción (Decreto Legislativo 1389 de 2026; Resolución conjunta ART–DNP 2969 de 2026); ficha de proyecto de la Alianza de Empresas y Fundaciones Unidas por Colombia; El Colombiano, entrevista a la Fundación Santo Domingo (noviembre de 2026).</p>
+  </div></section>
 </div>
 
 <!-- =================== INVENTARIO DE PROYECTOS =================== -->
@@ -1718,7 +1635,7 @@ function alertas(rep){
 /* ================= NAV / ROUTER ================= */
 function renderNav(){
   const v=(location.hash||"#inicio").slice(1);
-  let h=`<a href="#inicio">Consolidado</a><a href="#documento">Documento PAE</a><a href="#acciones">Acciones de la Gobernación</a><a href="#inventario">Inventario</a><a href="#fase3">Proyectos Fase III</a><a href="#oxi">Obras por Impuestos</a><a href="#pueblos">Pueblos Milagro</a><a href="#procaldas">ProCaldas</a><a href="#ia">IA para el PAE</a>`;
+  let h=`<a href="#inicio">Consolidado</a><a href="#financiar" class="fin">Formular y financiar</a><a href="#documento">Documento PAE</a><a href="#acciones">Acciones de la Gobernación</a><a href="#inventario">Inventario</a><a href="#fase3">Proyectos Fase III</a><a href="#oxi">Obras por Impuestos</a><a href="#pueblos">Pueblos Milagro</a><a href="#procaldas">ProCaldas</a><a href="#ia">IA para el PAE</a>`;
   if(SES&&SES.rol==="municipio")h+=`<a href="#municipio">Mi reporte</a>`;
   if(SES&&SES.rol==="gobernacion")h+=`<a href="#gobernacion">Panel Gobernación</a>`;
   if(SES&&SES.rol==="aliado")h+=`<a href="#gobernacion">Panel departamental</a>`;
@@ -1729,7 +1646,7 @@ function renderNav(){
   $$("#nav a").forEach(a=>{if(a.getAttribute("href")==="#"+v)a.setAttribute("aria-current","page")});
   const lb=$("#logoutBtn");if(lb)lb.addEventListener("click",()=>logout());
 }
-const VIEWS=["inicio","inventario","fase3","oxi","pueblos","procaldas","ia","ingresar","municipio","gobernacion"];
+const VIEWS=["inicio","financiar","inventario","fase3","oxi","pueblos","procaldas","ia","ingresar","municipio","gobernacion"];
 function route(){
   let v=(location.hash||"#inicio").slice(1);
   const anc=["resumen",...Object.keys(TAB_DE)].includes(v)?v:null;
