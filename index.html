@@ -626,13 +626,14 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
 @media (max-width:520px){.h4n{grid-template-columns:1fr 1fr;gap:8px}.h4n .n{padding:12px}.h4n .n span{font-size:13px}}
 .finkpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}.finkpi div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:14px 16px}.finkpi b{display:block;font:700 28px/1.1 var(--head);color:var(--gold-2)}.finkpi span{color:#e9f1ef;font-size:14.5px}
 .finruta{list-style:none;counter-reset:r;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;padding:0;margin:0}.finruta li{counter-increment:r;background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--teal);border-radius:14px;padding:18px 16px;display:grid;gap:8px;align-content:start}.finruta li::before{content:counter(r);font:700 30px/1 var(--head);color:var(--teal)}.finruta li b{font:700 18px/1.25 var(--head);color:var(--teal)}.finruta li span{font-size:15.5px;line-height:1.5}.finruta li.key{border-top-color:var(--gold);background:#fff8ea}.finruta li.key::before{color:var(--gold)}
-.finwin .card{display:flex;flex-direction:column;gap:10px;border-top:5px solid var(--teal)}.finwin .card:last-child{border-top-color:var(--gold)}.finwin h3{font-size:22px}.finwin h4{margin-top:8px;font-size:16px}.finwin p{font-size:16px;line-height:1.55;margin:0}
+.finwin{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.finwin .card{display:flex;flex-direction:column;gap:10px;border-top:5px solid var(--teal)}.finwin .card:nth-child(2){border-top-color:var(--blue)}.finwin .card:last-child{border-top-color:var(--gold)}.finwin h3{font-size:22px}.finwin h4{margin-top:8px;font-size:16px}.finwin p{font-size:16px;line-height:1.55;margin:0}
 .finhi{background:var(--soft);border-radius:12px;padding:14px 16px;font-size:15.5px;line-height:1.5}.finhi b{display:block;color:var(--teal);font-family:var(--head);margin-bottom:4px}
 .finbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
 .fincmp td{font-size:15px;vertical-align:top}.fincmp td:first-child{font-weight:600;color:var(--teal);white-space:nowrap}
 .finsec{display:grid;gap:12px}.finsec summary{cursor:pointer;font:700 18px/1.3 var(--head);color:var(--teal);display:flex;gap:12px;align-items:center}.finsec summary i{font-style:normal;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--teal);color:#fff;font-size:15px;flex:none}.finsec p{font-size:16px;line-height:1.55;margin:12px 0 0}.finsec .finsrc{color:var(--muted,#55615f);font-size:15px}
 .fincheck{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 22px}.fincheck li{position:relative;padding:14px 16px 14px 48px;background:var(--surface);border:1px solid var(--line);border-radius:12px;font-size:16px;line-height:1.45}.fincheck li::before{content:"✓";position:absolute;left:16px;top:13px;width:22px;height:22px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700}
 .finband{background:linear-gradient(100deg,var(--teal) 0%,#0b4446 100%);color:#fff;border-radius:18px;padding:24px 26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;margin-bottom:30px}.finband h2{color:#fff;font-size:26px}.finband p{margin:8px 0 0;color:#e2eeec;font-size:16.5px;line-height:1.5}.finband .eyebrow{color:var(--gold-2)}.finband .btn.ghost{color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
+@media (max-width:1100px){.finwin{grid-template-columns:1fr}}
 @media (max-width:900px){.finkpi{grid-template-columns:repeat(2,minmax(0,1fr))}.finruta{grid-template-columns:1fr}.fincheck{grid-template-columns:1fr}.finband{grid-template-columns:1fr}}
 .oxicta .finbtns .btn.ghost{color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
 .nav a.fin{color:#7a5310;background:#fbefd6}.nav a.fin[aria-current="page"]{background:var(--gold);color:#fff}
@@ -669,7 +670,7 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
 
   <section class="band white" id="resumen" aria-labelledby="h-res" style="scroll-margin-top:20px">
     <div class="wrap">
-      <div class="finband"><div><span class="eyebrow">Nueva fase de la reconstrucción</span><h2>Formular para financiar</h2><p>Los recursos llegan a los proyectos bien formulados. Conozca la ruta para llevar cada necesidad del PAE a un proyecto con estudios y diseños, y presentarlo a Obras por Impuestos para la Reconstrucción o a la Alianza de Empresas y Fundaciones Unidas por Colombia.</p></div><div class="finbtns"><a class="btn gold" href="#financiar">Ver la ruta</a><a class="btn ghost" href="documentos/Ficha_de_proyecto_Alianza_Empresas_y_Fundaciones.xlsm" download>Ficha de la Alianza</a></div></div>
+      <div class="finband"><div><span class="eyebrow">Nueva fase de la reconstrucción</span><h2>Formular para financiar</h2><p>Los recursos llegan a los proyectos bien formulados. Conozca la ruta para llevar cada necesidad del PAE a un proyecto con estudios y diseños, y presentarlo al Fondo Milagro, a Obras por Impuestos para la Reconstrucción o a la Alianza de Empresas y Fundaciones Unidas por Colombia.</p></div><div class="finbtns"><a class="btn gold" href="#financiar">Ver la ruta</a><a class="btn ghost" href="documentos/Ficha_de_proyecto_Alianza_Empresas_y_Fundaciones.xlsm" download>Ficha de la Alianza</a></div></div>
       <div class="shead"><div><small class="eyebrow">En 30 segundos</small><h2 id="h-res">Lo que hay que saber</h2><p>Tres preguntas, tres respuestas. Toque los términos subrayados para ver qué significan.</p></div></div>
       <div class="q30" id="q30"></div>
       <h3 style="margin-top:34px;font-size:20px">Del daño al proyecto financiado</h3>
@@ -1044,12 +1045,12 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
     <div>
       <span class="eyebrow">Nueva fase de la reconstrucción</span>
       <h1>Formular para financiar</h1>
-      <p class="lead">Caldas pasa de reportar daños a estructurar proyectos. Los recursos llegan a los proyectos bien formulados: aquí está la ruta para convertir una necesidad del PAE en un proyecto listo para presentar a Obras por Impuestos para la Reconstrucción (OxI-R) o a la Alianza de Empresas y Fundaciones Unidas por Colombia.</p>
+      <p class="lead">Caldas pasa de reportar daños a estructurar proyectos. Los recursos llegan a los proyectos bien formulados: aquí está la ruta para convertir una necesidad del PAE en un proyecto listo para presentar a Obras por Impuestos para la Reconstrucción (OxI-R) o a la Alianza de Empresas y Fundaciones Unidas por Colombia, además del Fondo Milagro de la Nación.</p>
       <div class="ctas"><a class="btn gold" href="#fin-ruta" onclick="event.preventDefault();document.getElementById('fin-ruta').scrollIntoView({behavior:'smooth'})">Ver la ruta</a><a class="btn ghost" href="documentos/Ficha_de_proyecto_Alianza_Empresas_y_Fundaciones.xlsm" download>Descargar la ficha de la Alianza</a><a class="btn ghost" href="#inventario">Inventario de proyectos</a></div>
       <div class="finkpi">
         <div><b>10</b><span>líneas de inversión en OxI-R</span></div>
         <div><b>50 %</b><span>del impuesto de renta puede pagarse con obras</span></div>
-        <div><b>$130.000 M</b><span>comprometidos por la Alianza de Empresas y Fundaciones</span></div>
+        <div><b>3</b><span>ventanillas: Fondo Milagro, OxI-R y la Alianza</span></div>
         <div><b>15 días</b><span>hábiles para conceptuar la viabilidad en OxI-R</span></div>
       </div>
     </div>
@@ -1062,14 +1063,25 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
       <li><b>Perfil del proyecto</b><span>Problema, objetivo, población beneficiaria, localización y costo estimado. El Formulador MGA de la plataforma guía este paso.</span></li>
       <li class="key"><b>Estudios y diseños</b><span>Es el paso que abre la puerta a la financiación. En OxI-R su costo puede incluirse dentro del valor del proyecto.</span></li>
       <li><b>Fase III</b><span>Proyecto en MGA con presupuesto, cronograma, predio, licencias y permisos, listo para viabilizar.</span></li>
-      <li><b>Fuente de financiación</b><span>Radicación en el banco de proyectos de OxI-R o presentación con la ficha de la Alianza, sumando recursos públicos cuando aplique.</span></li>
+      <li><b>Fuente de financiación</b><span>Fondo Milagro, banco de proyectos de OxI-R o ficha de la Alianza, sumando otros recursos públicos cuando aplique.</span></li>
     </ol>
     <div class="note info" style="margin-top:22px"><b class="t">Regla de la plataforma</b>Un proyecto cuenta como Fase III solo cuando tiene estudios y diseños definitivos. Por eso los proyectos en idea o perfil son la primera tarea de los formuladores.</div>
   </div></section>
 
   <section class="band cream"><div class="wrap">
-    <div class="shead"><span class="n">02</span><div><h2>Dos ventanillas para la reconstrucción</h2><p>Mecanismos creados o activados después del sismo del 10 de agosto de 2026 para que la inversión privada llegue a los municipios afectados.</p></div></div>
-    <div class="grid2 finwin">
+    <div class="shead"><span class="n">02</span><div><h2>Tres ventanillas para la reconstrucción</h2><p>Mecanismos creados o activados después del sismo del 10 de agosto de 2026 para que la inversión privada llegue a los municipios afectados.</p></div></div>
+    <div class="finwin">
+      <article class="card">
+        <span class="eyebrow">Recursos de la Nación</span>
+        <h3>Fondo Milagro</h3>
+        <p>El fondo del Gobierno nacional para atender y reconstruir los territorios afectados por el sismo. Es un patrimonio autónomo creado por el Decreto 1379 de 2026; su Consejo Directivo aprueba los programas y proyectos que se financian, y una Unidad de Gestión apoya su estructuración y priorización.</p>
+        <h4>Prioridades</h4>
+        <div class="oxichips"><span>Vivienda</span><span>Servicios básicos</span><span>Salud</span><span>Educación</span><span>Reactivación económica</span></div>
+        <div class="finhi"><b>Incluye estudios y diseños</b>Además de obras, puede financiar estudios, diseños, gerencias e interventorías.</div>
+        <h4>Cómo se presenta</h4>
+        <p>Los proyectos se reúnen en un banco de iniciativas construido a partir de los planes de acción de los municipios. Por eso cada proyecto debe estar en el PAE, con su soporte y su madurez al día en esta plataforma.</p>
+        <div class="finbtns"><a class="btn" href="#documento">PAE aprobado de Caldas</a><a class="btn ghost" href="#inventario">Inventario de proyectos</a></div>
+      </article>
       <article class="card">
         <span class="eyebrow">Inversión privada con cargo al impuesto de renta</span>
         <h3>Obras por Impuestos para la Reconstrucción (OxI-R)</h3>
@@ -1093,13 +1105,13 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
         <div class="finbtns"><a class="btn" href="documentos/Ficha_de_proyecto_Alianza_Empresas_y_Fundaciones.xlsm" download>Descargar la ficha (Excel)</a><a class="btn ghost" href="#fin-ficha" onclick="event.preventDefault();document.getElementById('fin-ficha').scrollIntoView({behavior:'smooth'})">Cómo diligenciarla</a></div>
       </article>
     </div>
-    <div class="card" style="margin-top:22px"><h3>Las dos ventanillas, lado a lado</h3>
-      <div class="scroll"><table class="t fincmp"><thead><tr><th></th><th>OxI-R</th><th>Alianza de Empresas y Fundaciones</th></tr></thead><tbody>
-        <tr><td>Quién pone los recursos</td><td>Empresas contribuyentes, con cargo a su impuesto de renta</td><td>Empresas y fundaciones aliadas, con recursos propios</td></tr>
-        <tr><td>Qué se presenta</td><td>Proyecto de inversión para el banco de proyectos de la ART</td><td>Ficha de proyecto de la Alianza</td></tr>
-        <tr><td>Estudios y diseños</td><td>Pueden incluirse en el valor del proyecto</td><td>Pueden solicitarse como asistencia técnica o financiación</td></tr>
-        <tr><td>Aportes</td><td>Obra entregada y recibida a satisfacción</td><td>Efectivo o especie, por año y por aliado</td></tr>
-        <tr><td>Acompañamiento en Caldas</td><td>Programa de Obras por Impuestos de la Gobernación</td><td>Equipo Coordinador de la Reconstrucción</td></tr>
+    <div class="card" style="margin-top:22px"><h3>Las tres ventanillas, lado a lado</h3>
+      <div class="scroll"><table class="t fincmp"><thead><tr><th></th><th>Fondo Milagro</th><th>OxI-R</th><th>Alianza de Empresas y Fundaciones</th></tr></thead><tbody>
+        <tr><td>Quién pone los recursos</td><td>La Nación, con recursos públicos y crédito multilateral</td><td>Empresas contribuyentes, con cargo a su impuesto de renta</td><td>Empresas y fundaciones aliadas, con recursos propios</td></tr>
+        <tr><td>Qué se presenta</td><td>Proyectos del plan de acción (PAE) de cada territorio</td><td>Proyecto de inversión para el banco de proyectos de la ART</td><td>Ficha de proyecto de la Alianza</td></tr>
+        <tr><td>Estudios y diseños</td><td>Pueden financiarse, junto con obras e interventorías</td><td>Pueden incluirse en el valor del proyecto</td><td>Pueden solicitarse como asistencia técnica o financiación</td></tr>
+        <tr><td>Aportes</td><td>Pagos directos desde el patrimonio autónomo</td><td>Obra entregada y recibida a satisfacción</td><td>Efectivo o especie, por año y por aliado</td></tr>
+        <tr><td>Acompañamiento en Caldas</td><td>Equipo Coordinador de la Reconstrucción</td><td>Programa de Obras por Impuestos de la Gobernación</td><td>Equipo Coordinador de la Reconstrucción</td></tr>
       </tbody></table></div>
     </div>
   </div></section>
@@ -1134,7 +1146,7 @@ footer .logos{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
       <div><h3>Acompañamiento para los municipios</h3><p>La Gobernación asigna formuladores a los proyectos del inventario para llevarlos a Fase III, y el Formulador MGA de la plataforma guía a cada alcaldía paso a paso.</p></div>
       <div class="finbtns"><a class="btn gold" href="#inventario">Ver el inventario</a><a class="btn ghost" href="#ingresar">Ingreso de alcaldías</a></div>
     </div>
-    <p class="srcnote" style="margin-top:18px">Fuentes: Agencia de Renovación del Territorio, Obras por Impuestos para la Reconstrucción (Decreto Legislativo 1389 de 2026; Resolución conjunta ART–DNP 2969 de 2026); ficha de proyecto de la Alianza de Empresas y Fundaciones Unidas por Colombia; El Colombiano, entrevista a la Fundación Santo Domingo (noviembre de 2026).</p>
+    <p class="srcnote" style="margin-top:18px">Fuentes: Decreto 1379 de 2026 (Fondo Milagro) y Presidencia de la República; Agencia de Renovación del Territorio, Obras por Impuestos para la Reconstrucción (Decreto Legislativo 1389 de 2026; Resolución conjunta ART–DNP 2969 de 2026); ficha de proyecto de la Alianza de Empresas y Fundaciones Unidas por Colombia; El Colombiano, entrevista a la Fundación Santo Domingo (noviembre de 2026).</p>
   </div></section>
 </div>
 
